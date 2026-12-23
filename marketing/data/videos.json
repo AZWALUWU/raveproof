@@ -1,0 +1,216 @@
+[
+  {
+    "id": "v-01-whatsapp",
+    "title": "Your best testimonial is buried in a WhatsApp chat",
+    "platform": "TikTok / Reels / Shorts",
+    "aspect": "9:16",
+    "duration_s": 30,
+    "format": "short",
+    "pillar": "Ask Better",
+    "status": "scripted",
+    "hook": "Your best testimonial is buried in a WhatsApp chat.",
+    "shots": [
+      { "t": "0–3s", "vo": "Your best testimonial is buried in a WhatsApp chat.", "screen": "Big text over blurred chat bubbles (illustrative graphic, no real messages/PII).", "visual": "Bold Fraunces caption top-safe area; faint chat bubble mock as texture; no real customer names or numbers.", "sfx": "Soft message pop; music starts low." },
+      { "t": "3–8s", "vo": "Someone told you your work changed their week. You said 'aww thanks', and it vanished.", "screen": "Text beat: 'Aww thanks.' → cursor scrolls past.", "visual": "Quick cut; emoji-free; subtle push-in.", "sfx": "Music groove." },
+      { "t": "8–16s", "vo": "One link fixes that. They rate you, write two sentences, add their name — no account.", "screen": "Screen capture of the demo form (docs/form-mobile-full.png / live capture at mobile viewport).", "visual": "Thumb-tap highlight; caption 'Demo: fictional Fern & Field — sample content' pinned bottom-left.", "sfx": "Tap click; music continues." },
+      { "t": "16–24s", "vo": "It lands in your inbox as pending. You approve it. Now it's on a wall that looks like your studio.", "screen": "Cut to demo inbox (dashboard-inbox capture, crop to mobile) → Demo wall Daylight (wall-light).", "visual": "Highlight pending chip → approve button; wipe to wall. Demo label stays visible.", "sfx": "Soft swoosh + confirm chime." },
+      { "t": "24–30s", "vo": "Free during public beta. Link in bio — start with the questions.", "screen": "End card: Raveproof mark + 'Free during public beta' + url.", "visual": "Coral gradient highlight; safe zones clear.", "sfx": "Music resolves." }
+    ],
+    "cta": "Start free (link in bio)",
+    "assets_needed": "New recording: mobile viewport captures of demo form + demo inbox + Daylight wall (or reuse existing docs mobile captures); chat-bubble graphic; captions burned in; trending-soft music track already licensed for local use (or no music for TikTok native).",
+    "source": "Real captures only; demo brand labelled fictional. Illustrative chat graphic must not imply real customers.",
+    "risks": "Do not show real WhatsApp UI or real customer messages; keep 'demo, fictional' label on every screen showing Fern & Field."
+  },
+  {
+    "id": "v-02-three-questions",
+    "title": "Stop asking 'can you write a testimonial?' — ask these 3",
+    "platform": "TikTok / Reels / Shorts",
+    "aspect": "9:16",
+    "duration_s": 28,
+    "format": "short",
+    "pillar": "Ask Better",
+    "status": "scripted",
+    "hook": "'Can you write a testimonial?' is why you get 'Great service!'",
+    "shots": [
+      { "t": "0–3s", "vo": "'Can you write a testimonial?' is why you get 'Great service!'", "screen": "Text beat on aubergine; 'Great service!' in big coral.", "visual": "Card-style typography, dot grid, quick zoom.", "sfx": "Beat drop." },
+      { "t": "3–7s", "vo": "A blank page freezes people. Three small questions don't.", "screen": "Blank white card with cursor blinking → splits into three chips.", "visual": "Text motion.", "sfx": "Tick ticks." },
+      { "t": "7–16s", "vo": "One: what was going on before? Two: what changed after — one specific example. Three: who would you recommend this to?", "screen": "Three numbered beats, one per question; small supporting text.", "visual": "Coral numbers, Fraunces headline per beat, 2.5–3s each.", "sfx": "Three soft ticks." },
+      { "t": "16–24s", "vo": "Before gives context. Change gives evidence. Who gives recognition. That's a testimonial people actually read.", "screen": "Split layout: question → what it does.", "visual": "Clean motion; no fake example quote unless labelled illustrative.", "sfx": "Music build." },
+      { "t": "24–28s", "vo": "Free generator builds your set in 20 seconds. No signup. Link in bio.", "screen": "End card: 'Free Testimonial Questions Generator' + Raveproof mark.", "visual": "Coral highlight; url text.", "sfx": "Resolve." }
+    ],
+    "cta": "Free Testimonial Questions Generator (link in bio)",
+    "assets_needed": "Motion graphics render (new, reuses brand fonts + card system); optional 2s screen recording scrolling the tool.",
+    "source": "Pillar testimonial-questions; captions from marketing/data/cards.json w01 carousel.",
+    "risks": "Keep voiceover pace under 150 words; on-screen text must stay inside safe zones (top 12% / bottom 25% clear)."
+  },
+  {
+    "id": "v-03-loop-reuse",
+    "title": "12-second loop — hero cursor through collect → embed",
+    "platform": "TikTok / Reels / Shorts / X / Peerlist",
+    "aspect": "9:16",
+    "duration_s": 12,
+    "format": "short-reuse",
+    "pillar": "Proof Without Bloat",
+    "status": "ready-existing-render",
+    "hook": "One cursor. Four steps. One line of embed.",
+    "shots": [
+      { "t": "0–12s", "vo": "No voiceover — caption text only.", "screen": "Existing render: videos/raveproof-engaging.mp4 (60 fps vertical loop: cursor travels collect → curate → design → embed, camera pulls out).", "visual": "Reuse as-is; add platform-native caption text in the post description: 'One form → one approval inbox → four themes → one script tag. Demo data is fictional and labelled. Free during public beta.'", "sfx": "Existing music/SFX embedded in the render." }
+    ],
+    "cta": "Demo link in bio / reply",
+    "assets_needed": "None — existing videos/raveproof-engaging.mp4. (Optional: new end-card overlay if posting after launch.)",
+    "source": "Existing film: videos/raveproof-engaging.mp4 (rendered 2026-12-23).",
+    "risks": "Do not re-cut/re-watermark for TikTok; if cross-posting to platforms that penalise visible watermarks, render a clean version. Caption must label demo brands fictional."
+  },
+  {
+    "id": "v-04-embed-shadow-dom",
+    "title": "One script tag. No style leaks.",
+    "platform": "TikTok / Reels / Shorts + X native video",
+    "aspect": "9:16",
+    "duration_s": 34,
+    "format": "short",
+    "pillar": "One Line Embed",
+    "status": "scripted",
+    "hook": "Paste-in widgets shouldn't be able to break your CSS.",
+    "shots": [
+      { "t": "0–3s", "vo": "Paste-in widgets shouldn't be able to break your CSS.", "screen": "Text beat; a site's CSS 'breaks' (mock h1 turns orange) for 1 second as a joke graphic.", "visual": "Clear it's a mock page, not a real site.", "sfx": "Glitch blip." },
+      { "t": "3–10s", "vo": "The whole embed is one div and one async script tag.", "screen": "Code snippet typed on screen: <div data-raveproof=\"your-wall\"></div> + script tag.", "visual": "Monospace, high contrast, caption stays 2 lines max.", "sfx": "Keyboard clicks." },
+      { "t": "10–20s", "vo": "It renders inside a Shadow DOM. Your styles don't reach in, and the widget's styles don't leak out.", "screen": "Screen capture of /embed-demo scrolling to the wall (docs/embed-demo / embed-reviews captures).", "visual": "Demo storefront is a clearly labelled demo page.", "sfx": "Soft whoosh + music." },
+      { "t": "20–28s", "vo": "Approve a new testimonial in the inbox, refresh the page, it's there. No re-pasting the snippet.", "screen": "Quick cut: demo inbox approve → embed refresh.", "visual": "Show the pending → approved transition (demo workspace labelled).", "sfx": "Confirm chime." },
+      { "t": "28–34s", "vo": "No signup demo. Free during public beta. Try the embed demo.", "screen": "End card: 'See the live embed demo' + Raveproof mark.", "visual": "Safe-zone aware.", "sfx": "Resolve." }
+    ],
+    "cta": "Try the embed demo (link in bio)",
+    "assets_needed": "New capture required for approve→refresh flow (or reuse docs/dashboard-inbox + docs/embed-demo as stills with motion); code typing animation.",
+    "source": "Pillar embed-testimonial-wall; fact sheet embed facts.",
+    "risks": "Don't quote a script size; don't claim 'never leaks anything' — Shadow DOM prevents style bleed both ways, with standard browser-inheritance caveats noted in the article."
+  },
+  {
+    "id": "v-05-before-after",
+    "title": "Same feedback. Three testimonials. Only one sells.",
+    "platform": "Reels / TikTok / Shorts / LinkedIn native video",
+    "aspect": "9:16",
+    "duration_s": 26,
+    "format": "short",
+    "pillar": "The Proof Lab",
+    "status": "scripted",
+    "hook": "Same customer. Same feedback. Three very different testimonials.",
+    "shots": [
+      { "t": "0–3s", "vo": "Same customer. Same feedback. Three very different testimonials.", "screen": "Text beat: 'A / B / C' stacked in big type.", "visual": "Card system; no faces needed.", "sfx": "Beat." },
+      { "t": "3–10s", "vo": "A: 'Great experience. Highly professional. Would recommend.'", "screen": "Card A in serif, all generic; 'Fictional illustration' small label.", "visual": "Grayed-out, small.", "sfx": "One dull note." },
+      { "t": "10–16s", "vo": "B: 'I was wasting hours every week. Now it takes a few minutes.'", "screen": "Card B zooms; before/after underlines appear.", "visual": "Coral highlights on 'wasting hours' and 'a few minutes'.", "sfx": "Two-note rise." },
+      { "t": "16–23s", "vo": "C adds a doubt: 'I almost didn't switch because I assumed it'd be another thing to learn. Six weeks in, Monday mornings are just ready.'", "screen": "Card C; words 'I almost didn't' highlighted.", "visual": "All caps label at bottom: 'Illustrative example — fictional, not a customer quote.'", "sfx": "Warm resolve." },
+      { "t": "23–26s", "vo": "The doubt is what makes it believable. Ask: what almost stopped you?", "screen": "End card: 'What almost stopped you from saying yes?' + Raveproof mark.", "visual": "One CTA soft.", "sfx": "Out." }
+    ],
+    "cta": "Read the anatomy guide / free question generator",
+    "assets_needed": "Motion graphics only — no product capture required; reuses brand fonts & card palette.",
+    "source": "Pillar anatomy-of-a-great-testimonial; examples are explicitly fictional illustrations and must be labelled on screen.",
+    "risks": "Label 'fictional illustration' must remain visible the whole time any example is on screen."
+  },
+  {
+    "id": "v-06-product-tour",
+    "title": "Raveproof in 60 seconds — collect, curate, design, embed, measure",
+    "platform": "YouTube / landing page / sales follow-ups",
+    "aspect": "16:9",
+    "duration_s": 68,
+    "format": "walkthrough",
+    "pillar": "Proof Without Bloat",
+    "status": "scripted-recut",
+    "hook": "Testimonials that sell, minus the bloat.",
+    "shots": [
+      { "t": "0–6s", "vo": "Testimonials shouldn't need a 40-tab review suite. Raveproof does four things, calmly.", "screen": "Landing hero + brand mark; cut from existing product-film opening.", "visual": "Use captures from videos/raveproof-product.mp4 where possible.", "sfx": "Music bed." },
+      { "t": "6–20s", "vo": "Collect. Share one link. Customers rate 1 to 5 stars, write a note, add their name and role — no account. A video link is optional on Pro.", "screen": "Demo form at /c/fern-and-field-story (mobile frame + desktop).", "visual": "Cursor fills a demo entry. Label: demo, fictional Fern & Field — sample content.", "sfx": "Taps." },
+      { "t": "20–34s", "vo": "Curate. Every submission arrives pending. Approve, feature, hide, edit or delete before anything goes live.", "screen": "Demo inbox: Halcyon Studio demo workspace (fictional sample data).", "visual": "Approve one note, feature another.", "sfx": "Soft clicks + chime." },
+      { "t": "34–46s", "vo": "Design. Your logo, accent colour, headline, a CTA button and four hand-tuned themes.", "screen": "Wall Daylight → Editorial → Midnight (demo walls).", "visual": "Theme wipes; demo label on screen.", "sfx": "Whooshes." },
+      { "t": "46–58s", "vo": "Embed. One div and one script tag. Shadow DOM keeps your site's CSS and the widget's CSS apart.", "screen": "/embed-demo page + snippet highlight.", "visual": "Show the two lines + rendered wall.", "sfx": "Music builds." },
+      { "t": "58–68s", "vo": "Measure without tracking. Public walls and embeds count wall views, widget loads, CTA clicks, form views, submits and conversion — as aggregates. Free during public beta.", "screen": "Demo analytics tab → end card.", "visual": "Demo label; end card CTA 'Try the live demo'.", "sfx": "Resolve." }
+    ],
+    "cta": "Try the live demo — /?utm_source=youtube&utm_medium=video&utm_campaign=evergreen-product-tour&utm_content=v-06-product-tour",
+    "assets_needed": "Re-cut from real captures already used in videos/raveproof-product.mp4 + fresh screen recordings of the demo flow for narration-aligned motion; voiceover optional (captions-only version acceptable).",
+    "source": "Real product captures; demo brands labelled fictional.",
+    "risks": "Keep claims to fact sheet; don't say 'unlimited'; mention demo data on screen. YouTube SEO: title match, chapters, captions, clear destination URL."
+  },
+  {
+    "id": "v-07-agency-client-wall",
+    "title": "Your next retainer is hiding in your client's approval inbox",
+    "platform": "LinkedIn native video / YouTube Shorts / Reels",
+    "aspect": "9:16",
+    "duration_s": 38,
+    "format": "short",
+    "pillar": "Agency & Local Proof",
+    "status": "scripted",
+    "hook": "Client: 'Can you put our reviews on the new site?' You: 'Sure… which ones?'",
+    "shots": [
+      { "t": "0–4s", "vo": "Client: 'Can you put our reviews on the new site?' You: 'Sure… which ones?'", "screen": "Text dialogue cards.", "visual": "Two chat bubbles in brand colours (mock, no real client names).", "sfx": "Pop, pop." },
+      { "t": "4–12s", "vo": "Screenshots are a one-time job that breaks every time a new review arrives.", "screen": "A grid of review cards gets a new one added → layout breaks (mock).", "visual": "Clear visual gag.", "sfx": "Record scratch-lite." },
+      { "t": "12–24s", "vo": "Build it once: a form for new reviews, an approval inbox, and a themed wall with the client's logo and colour.", "screen": "Demo inbox → wall Daylight → wall Editorial (demo, fictional labels).", "visual": "Fast cuts synced with beats.", "sfx": "Beat + whooshes." },
+      { "t": "24–32s", "vo": "One script tag puts it on their site. Shadow DOM keeps your CSS intact. Export their words at hand-off.", "screen": "Embed demo page; snippet text; export button hint (demo workspace).", "visual": "Caption: 'CSV/JSON export is Pro, unlocked in beta.'", "sfx": "Click." },
+      { "t": "32–38s", "vo": "Package it as a deliverable. Raveproof is free to test; Agency plan is a waitlist. Tell me what's missing.", "screen": "End card: 'The Agency Proof Kit' + Raveproof mark.", "visual": "No fake client logos or testimonials.", "sfx": "Resolve." }
+    ],
+    "cta": "Read the Agency Proof Kit / join the Agency waitlist",
+    "assets_needed": "New motion graphic + real captures (demo walls, embed demo, demo inbox).",
+    "source": "Pillar agency-proof-kit. Must say Agency is waitlist-only; no teams/client logins yet.",
+    "risks": "Do not imply a dedicated agency console, white-label SaaS, team seats or affiliate commissions exist."
+  },
+  {
+    "id": "v-08-pending",
+    "title": "Nothing goes live until you approve it.",
+    "platform": "Reels / TikTok / Shorts / X",
+    "aspect": "9:16",
+    "duration_s": 22,
+    "format": "short",
+    "pillar": "Proof Without Bloat",
+    "status": "scripted",
+    "hook": "Auto-publish is why some brands have a testimonial that makes them wince.",
+    "shots": [
+      { "t": "0–3s", "vo": "Auto-publish is why some brands have a testimonial that makes them wince.", "screen": "Text beat on aubergine.", "visual": "Bold serif; coral highlight on 'wince'.", "sfx": "Low beat." },
+      { "t": "3–10s", "vo": "In Raveproof, every submission lands as pending. Nothing is public yet.", "screen": "Demo inbox capture (dashboard-inbox.jpg), highlight pending status.", "visual": "Zoom into pending chip; demo label visible.", "sfx": "Click." },
+      { "t": "10–18s", "vo": "Approve, feature, hide, or fix a typo first. You decide what the world sees.", "screen": "Highlight actions: Approve → Feature; Edit note.", "visual": "Demo workspace labelled fictional sample data.", "sfx": "Confirm chimes." },
+      { "t": "18–22s", "vo": "You approve every word. Free during public beta.", "screen": "End card: 'Approval before applause' + Raveproof mark.", "visual": "One CTA soft.", "sfx": "Out." }
+    ],
+    "cta": "Try the live demo (link in bio)",
+    "assets_needed": "Reuse docs/dashboard-inbox capture or fresh capture of the demo inbox; motion text.",
+    "source": "Fact sheet pending-by-default inbox.",
+    "risks": "Use the fictional demo workspace only; never show a real user's inbox."
+  },
+  {
+    "id": "v-09-free-tool",
+    "title": "This free tool writes your testimonial ask in 20 seconds",
+    "platform": "Reels / TikTok / Shorts / X",
+    "aspect": "9:16",
+    "duration_s": 30,
+    "format": "short",
+    "pillar": "Ask Better",
+    "status": "scripted",
+    "hook": "Stop guessing what to ask happy customers.",
+    "shots": [
+      { "t": "0–3s", "vo": "Stop guessing what to ask happy customers.", "screen": "Text beat.", "visual": "Card system.", "sfx": "Beat." },
+      { "t": "3–12s", "vo": "Pick who you're asking and what just happened. A coach after a cohort. A studio after a first visit.", "screen": "Screen recording of /tools/testimonial-questions/ — tapping persona/moment pills.", "visual": "Mobile viewport; smooth scroll.", "sfx": "Taps." },
+      { "t": "12–22s", "vo": "It builds the ask message, a short 3-question version and the full set. Copy everything. No signup, nothing stored.", "screen": "Result card: ask script + short list + full set; copy button pressed.", "visual": "Highlight 'Copied ✓'.", "sfx": "Confirm click." },
+      { "t": "22–30s", "vo": "Then send it with your Raveproof form link. Link in bio — it's free.", "screen": "End card: tool URL + Raveproof mark.", "visual": "URL readable; safe zones clear.", "sfx": "Resolve." }
+    ],
+    "cta": "Open the free tool (link in bio)",
+    "assets_needed": "New mobile screen recording of the live tool (after deployment on the app Worker).",
+    "source": "Live tool: public/tools/testimonial-questions/index.html; no data leaves the browser.",
+    "risks": "Record only the tool UI; don't show browser bookmarks/personal tabs. Keep 'no signup, nothing stored' accurate."
+  },
+  {
+    "id": "v-10-honest-pricing",
+    "title": "Why Pro is free during the Raveproof beta",
+    "platform": "X / LinkedIn native / Reels",
+    "aspect": "9:16",
+    "duration_s": 24,
+    "format": "short",
+    "pillar": "Proof Without Bloat",
+    "status": "scripted",
+    "hook": "Most launches promise forever-free pricing. I'm not going to.",
+    "shots": [
+      { "t": "0–4s", "vo": "Most launches promise forever-free pricing. I'm not going to.", "screen": "Text beat; crossed-out 'FOREVER FREE' sticker (mock, clearly a graphic).", "visual": "Dry, clean.", "sfx": "Beat." },
+      { "t": "4–13s", "vo": "Raveproof is in public beta. Billing isn't wired yet, so every workspace gets Pro-level features unlocked free. No card, no countdown.", "screen": "launch-pricing card + demo dashboard upgrade capture (labelled demo workspace).", "visual": "Show pricing cards: Free $0, Pro $19, Agency $49 waitlist.", "sfx": "Soft tick." },
+      { "t": "13–20s", "vo": "When billing opens, the listed prices apply: Free stays zero, Pro nineteen a month, Agency forty-nine on a waitlist. No date promised.", "screen": "Pricing card text beats, one per line.", "visual": "Keep exact wording from fact sheet.", "sfx": "Tick tick." },
+      { "t": "20–24s", "vo": "Honest beta. Try the demo.", "screen": "End card: 'Free while we finish billing' + Raveproof mark.", "visual": "Coral highlight.", "sfx": "Out." }
+    ],
+    "cta": "Try the demo (link in bio)",
+    "assets_needed": "Rendered card launch-pricing.png + motion text; optional demo upgrade capture docs/dashboard-upgrade.png (label demo).",
+    "source": "Fact sheet plans & beta status (shared/board.ts). No billing date, no 'free forever'.",
+    "risks": "Do not write 'Free stays zero forever' — say 'Free $0 plan'. Agency is waitlist-only; Sunset theme is Agency-level."
+  }
+]

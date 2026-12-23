@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Raveproof Card Studio</title>
+<link rel="stylesheet" href="./card.css" />
+<style>
+  body { display: flex; align-items: center; justify-content: center; }
+  #root { width: 100vw; height: 100vh; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const MARK = `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF3D6E"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#mg)"/><path d="M14 22a8 8 0 0 1 8-8h20a8 8 0 0 1 8 8v14a8 8 0 0 1-8 8H30l-9 8v-8h-1a6 6 0 0 1-6-6z" fill="#fff"/><path d="M32 37.5c-5.8-3.4-9.5-6.6-9.5-10.9 0-3 2.3-5.1 5-5.1 1.9 0 3.5 1 4.5 2.6 1-1.6 2.6-2.6 4.5-2.6 2.7 0 5 2.1 5 5.1 0 4.3-3.7 7.5-9.5 10.9z" fill="#FF3D6E"/></svg>`;
+
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// title can be a string or an array of segments: { t: "text", hl: true } or plain strings.
+function renderTitle(title) {
+  const segs = Array.isArray(title) ? title : [{ t: title }];
+  return segs.map(s => typeof s === "string" ? esc(s) : s.hl ? `<span class="hl">${esc(s.t)}</span>` : esc(s.t)).join("");
+}
+
+function ribbon(path, cls) {
+  return `<svg class="ribbon ${cls}" viewBox="0 0 600 400" fill="none" aria-hidden="true"><path d="${path}" stroke="url(#rg)" stroke-width="2.2" stroke-linecap="round"/><defs><linearGradient id="rg" x1="0" y1="0" x2="600" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#FF6B8E" stop-opacity=".9"/><stop offset="1" stop-color="#FFB36B" stop-opacity=".15"/></linearGradient></defs></svg>`;
+}
+
+window.renderCard = function (card) {
+  const root = document.getElementById("root");
+  const format = card.format || "landscape";
+  const kind = card.kind || "poster";
+  const classes = ["card", `kind-${kind}`].concat(card.theme === "paper" ? ["theme-paper"] : []).join(" ");
+  const hasCarousel = card.carousel && card.carousel.total > 1;
+  const dots = hasCarousel ? `<div class="dots" aria-hidden="true">${Array.from({ length: card.carousel.total }, (_, i) => `<i class="${i + 1 === card.carousel.n ? "on" : ""}"></i>`).join("")}</div>` : `<span class="note">${esc(card.footNote || "")}</span>`;
+
+  const header = `<header class="eyebrow"><span class="left"><span class="dot"></span>${esc(card.eyebrow || "Raveproof")}</span>${hasCarousel ? `<span class="slidecount">${card.carousel.n} / ${card.carousel.total}</span>` : ""}</header>`;
+
+  let body = "";
+  if (kind === "poster" || kind === "carousel") {
+    body = `${card.badge ? `<span class="badge${card.badgeGhost ? " ghost" : ""}">${esc(card.badge)}</span>` : ""}<h1 class="display">${renderTitle(card.title)}</h1>${card.sub ? `<p class="sub">${card.sub}</p>` : ""}`;
+  } else if (kind === "statement") {
+    body = `${card.badge ? `<span class="badge ghost">${esc(card.badge)}</span>` : ""}<span class="qmark" aria-hidden="true">&ldquo;</span><p class="statement-text">${renderTitle(card.title)}</p>${card.sub ? `<p class="sub">${card.sub}</p>` : ""}`;
+  } else if (kind === "list") {
+    const items = (card.items || []).map((it, i) => `<li><span class="num">${i + 1}</span><span class="txt"><span class="t">${esc(it.t)}</span>${it.d ? `<span class="d">${esc(it.d)}</span>` : ""}</span></li>`).join("");
+    body = `${card.title ? `<h1 class="display">${renderTitle(card.title)}</h1>` : ""}${card.sub ? `<p class="sub">${card.sub}</p>` : ""}<ol class="items">${items}</ol>`;
+  } else if (kind === "demo") {
+    body = `<div class="head"><h1 class="display">${renderTitle(card.title)}</h1>${card.badge ? `<span class="badge ghost">${esc(card.badge)}</span>` : ""}</div>
+      <div class="browser">
+        <div class="chrome"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="urlbar">${esc(card.url || "raveproof.app-test2.workers.dev")}</span><span style="width:48px"></span></div>
+        <div class="shot${card.fit === "contain" ? " tall" : ""}">
+          <img src="${esc(card.image)}" alt="${esc(card.alt || "")}" />
+          ${card.imageLabel ? `<span class="demo-flag"><b>Demo</b> ${esc(card.imageLabel)}</span>` : ""}
+        </div>
+      </div>
+      ${card.caption ? `<p class="caption">${card.caption}</p>` : ""}`;
+  }
+
+  root.innerHTML = `<div class="${classes}" data-format="${format}">
+    ${ribbon("M12 330C120 210 210 60 400 96s160 190 70 220-190-40-140-130", "r1")}
+    ${ribbon("M30 70C160 150 260 330 560 300", "r2")}
+    <div class="grid-overlay"></div><div class="grain"></div>
+    ${header}
+    <main class="body">${body}</main>
+    <footer class="foot">
+      <div class="brandline">${MARK}<span>Raveproof</span>${card.showUrl === false ? "" : `<span class="url">${esc(card.urlShort || "raveproof.app-test2.workers.dev")}</span>`}</div>
+      ${dots}
+    </footer>
+  </div>`;
+  return document.fonts.ready.then(() => Promise.all(Array.from(document.images).map(img => img.complete ? true : new Promise(res => { img.onload = img.onerror = res; })))).then(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))));
+};
+</script>
+</body>
+</html>

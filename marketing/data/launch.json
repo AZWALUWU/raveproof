@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "owner": "launch-manager",
+    "updated": "2026-12-23",
+    "anchorLaunch": "2027-01-13",
+    "timezone": "WIB (UTC+7); Product Hunt day starts 12:01 AM PT = 3:01 PM WIB",
+    "budget": "$0",
+    "goal": "Real feedback + first activated workspaces. Not a leaderboard promise.",
+    "primaryMetric": "Feedback conversations started + demo starts (UTM) -> activated workspaces (approved testimonial + published wall/embed)",
+    "rules": "No upvote asks, no incentives, no vote rings, no mass/cold DMs. Re-check platform rules on launch day. Label fictional demo brands. Beta status accurate: Pro unlocked free while billing unfinished; no date promised; Agency waitlist."
+  },
+  "platforms": [
+    {
+      "name": "Product Hunt",
+      "launchDate": "2027-01-13",
+      "launchTime": "12:01 AM PT / 3:01 PM WIB",
+      "cost": "Free",
+      "status": "not started",
+      "requirements": "Personal verified account; tagline <=60 chars; description <=500 chars; >=1 image 1270x760; 240x240 logo; maker comment <=5,000 chars. Do NOT ask for upvotes or offer anything in exchange. Check current uploader specs.",
+      "assetsReady": ["launch-cover (1270x760, rendered)", "w02-demo-wall", "w02-demo-analytics", "w02-demo-inbox", "w02-approval-square", "launch-pricing", "videos/raveproof-product.mp4"],
+      "todo": ["Create PH personal profile + draft", "Crop/gallery select 5-7 images at 1270x760 (verify spec)", "Personalise maker comment in own voice", "Schedule launch + verify", "Reply bank + UTM links loaded"],
+      "link": "https://raveproof.app-test2.workers.dev/?utm_source=producthunt&utm_medium=launch&utm_campaign=w02-launch-proof-without-bloat&utm_content=ph-listing"
+    },
+    {
+      "name": "Peerlist Launchpad",
+      "launchDate": "2027-01-11",
+      "launchTime": "Weekly window opens Monday",
+      "cost": "Free",
+      "status": "not started",
+      "requirements": "Individual verified profile (real name + photo); add project; no upvote asks/DM spam; answer comments.",
+      "todo": ["Verify profile", "Add Raveproof project", "Prepare launch comment from content/launch/show-hn-peerlist-ih.md"]
+    },
+    {
+      "name": "Uneed (free queue)",
+      "launchDate": null,
+      "launchTime": "Queue at least 50 days out",
+      "cost": "Free queue (paid fast-track skipped)",
+      "status": "not started",
+      "requirements": "Free queue; 10 upvotes keeps listing, 20 for do-follow backlink. No paid placement at $0 budget.",
+      "todo": ["Join free queue Day 1 (week of Dec 24)"]
+    },
+    {
+      "name": "Startup Stash (free application)",
+      "launchDate": null,
+      "launchTime": "Editorial review, can take weeks",
+      "cost": "Free application (paid $299-$599 skipped)",
+      "status": "not started",
+      "requirements": "Editor-reviewed, selective; apply free only.",
+      "todo": ["Submit free application week of Dec 24"]
+    },
+    {
+      "name": "Fazier Basic Free",
+      "launchDate": null,
+      "cost": "Free with homepage/footer backlink requirement",
+      "status": "decide",
+      "requirements": "Reviewed within 30 days; free plan requires a backlink to Fazier on homepage/footer. Only submit if a footer link is acceptable.",
+      "todo": ["Decide on backlink trade-off", "Re-check requirements on live page"]
+    },
+    {
+      "name": "TinyLaunch Standard Free",
+      "launchDate": null,
+      "cost": "Free",
+      "status": "decide",
+      "requirements": "Free launches can stay in homepage queue; top-3 badge/backlink requires embedding badge with dofollow link — only if comfortable.",
+      "todo": ["Re-check requirements", "Submit early Jan if accepted"]
+    },
+    {
+      "name": "Hacker News (Show HN)",
+      "launchDate": "2027-01-14",
+      "launchTime": "9 PM WIB / 9 AM ET (optional)",
+      "cost": "Free",
+      "status": "optional",
+      "requirements": "Something users can try immediately, personal + technical, founder present, title starts 'Show HN', no upvote asks, no marketing language, do not delete and repost.",
+      "todo": ["Decide on Jan 12 whether demo + technical story are ready", "Founder edits first comment to own voice"]
+    },
+    {
+      "name": "Indie Hackers",
+      "launchDate": "2027-01-15",
+      "launchTime": "After launch (Day 23 of 30-day plan)",
+      "cost": "Free",
+      "status": "planned",
+      "requirements": "Story-first post with real numbers and lessons; fill numbers section with real data only.",
+      "todo": ["Draft real results section after launch week", "Reply to every substantive comment"]
+    },
+    {
+      "name": "Reddit",
+      "launchDate": null,
+      "cost": "Free",
+      "status": "rules-check-required",
+      "requirements": "Read each subreddit's live rules; account history required; many ban links/self-promo; no drive-by or fake posts. If unsure, don't post.",
+      "todo": ["Pick 1-2 subreddits, read live rules manually", "Participate genuinely for >=1 week before any mention"]
+    },
+    {
+      "name": "BetaList",
+      "launchDate": null,
+      "cost": "Paid only",
+      "status": "skipped",
+      "requirements": "All submissions paid (verified 23 Dec 2026).",
+      "todo": []
+    },
+    {
+      "name": "DevHunt",
+      "launchDate": null,
+      "cost": "Free/paid",
+      "status": "skipped",
+      "requirements": "Developer tools only — not a fit.",
+      "todo": []
+    },
+    {
+      "name": "MicroLaunch",
+      "launchDate": null,
+      "cost": "Free path unverified; paid shown",
+      "status": "parked",
+      "requirements": "Confirm free submission path before considering.",
+      "todo": []
+    },
+    {
+      "name": "SaaSHub / AlternativeTo / G2 / Capterra",
+      "launchDate": null,
+      "cost": "Varies",
+      "status": "post-launch-only",
+      "requirements": "Need real reviews/customers; never seed reviews.",
+      "todo": []
+    }
+  ],
+  "assets": [
+    { "id": "product-film", "path": "videos/raveproof-product.mp4", "use": "PH gallery video; launch posts", "status": "existing" },
+    { "id": "promo-film", "path": "videos/raveproof-promo.mp4", "use": "IH/YouTube embed; follow-ups", "status": "existing" },
+    { "id": "vertical-loop", "path": "videos/raveproof-engaging.mp4", "use": "Reels/Shorts/TikTok/X/Peerlist teaser", "status": "existing" },
+    { "id": "screens", "path": "docs/landing.png, form.png, dashboard-inbox.png, dashboard-analytics.png, wall-fern-and-field.png, wall-editorial.png, embed-demo.png, dashboard-upgrade.png", "use": "Gallery images; directory listings", "status": "existing" },
+    { "id": "social-cards", "path": "marketing/assets/social/*.png", "use": "Launch cover, POV cards, demo cards, pricing card, carousels", "status": "rendered-22-cards" },
+    { "id": "captions-alt", "path": "marketing/assets/social/captions.md", "use": "Captions + alt text for every rendered card", "status": "generated" },
+    { "id": "ph-copy", "path": "marketing/content/launch/product-hunt.md", "use": "Listings, maker comment, launch-day posts", "status": "draft-needs-founder-personalisation" },
+    { "id": "reply-bank", "path": "marketing/content/launch/reply-bank.md", "use": "Comment replies on launch day", "status": "proofed" },
+    { "id": "outreach", "path": "marketing/content/launch/outreach.md", "use": "Feedback asks, partner/local outreach, consent asks", "status": "proofed" },
+    { "id": "show-hn-ih", "path": "marketing/content/launch/show-hn-peerlist-ih.md", "use": "Show HN, Peerlist, IH and Reddit drafts", "status": "draft" },
+    { "id": "directory-copy", "path": "marketing/content/launch/show-hn-peerlist-ih.md §5", "use": "Directory listings (short description, tagline)", "status": "draft" }
+  ],
+  "utm": {
+    "productHunt": "https://raveproof.app-test2.workers.dev/?utm_source=producthunt&utm_medium=launch&utm_campaign=w02-launch-proof-without-bloat&utm_content=ph-listing",
+    "productHuntDemo": "https://raveproof.app-test2.workers.dev/?utm_source=producthunt&utm_medium=launch&utm_campaign=w02-launch-proof-without-bloat&utm_content=ph-maker-demo",
+    "peerlist": "https://raveproof.app-test2.workers.dev/?utm_source=peerlist&utm_medium=launch&utm_campaign=w02-launch-proof-without-bloat&utm_content=peerlist-launch",
+    "hackerNews": "https://raveproof.app-test2.workers.dev/?utm_source=hackernews&utm_medium=community&utm_campaign=w02-launch-proof-without-bloat&utm_content=hn-show",
+    "indieHackers": "https://raveproof.app-test2.workers.dev/?utm_source=indiehackers&utm_medium=community&utm_campaign=w02-launch-proof-without-bloat&utm_content=ih-post",
+    "linkedin": "https://raveproof.app-test2.workers.dev/?utm_source=linkedin&utm_medium=social&utm_campaign=w02-launch-proof-without-bloat&utm_content=w02-li-01",
+    "x": "https://raveproof.app-test2.workers.dev/?utm_source=x&utm_medium=social&utm_campaign=w02-launch-proof-without-bloat&utm_content=w02-x-01"
+  },
+  "checklist": {
+    "prep": [
+      { "task": "Create/verify Product Hunt personal profile + draft", "due": "2026-12-24", "done": false },
+      { "task": "Verify Peerlist profile; add project", "due": "2026-12-24", "done": false },
+      { "task": "Join Uneed free queue; apply Startup Stash free", "due": "2026-12-24", "done": false },
+      { "task": "Read live rules of 2-3 subreddits; start genuine participation", "due": "2026-12-26", "done": false },
+      { "task": "Build 50-contact warm list (1 line each on fit)", "due": "2026-12-27", "done": false },
+      { "task": "Decide on Fazier/TinyLaunch free backlink requirements", "due": "2027-01-05", "done": false },
+      { "task": "Send 10-20 feedback-only messages (no upvote asks)", "due": "2027-01-08", "done": false },
+      { "task": "Collect 3-5 real feedback conversations; log in signals.md", "due": "2027-01-09", "done": false },
+      { "task": "Ask 2-3 testers for consent-based quote (consent log)", "due": "2027-01-09", "done": false },
+      { "task": "Dry run: PH page, gallery, videos, links, UTMs, reply bank", "due": "2027-01-10", "done": false }
+    ],
+    "launchWeek": [
+      { "task": "Peerlist launch; reply to every comment", "due": "2027-01-11", "done": false },
+      { "task": "Product Hunt live 15:01 WIB; pinned maker comment; reply within 15 min", "due": "2027-01-13", "done": false },
+      { "task": "21:00 WIB X + LinkedIn launch post (feedback only)", "due": "2027-01-13", "done": false },
+      { "task": "Cover US morning/afternoon; log questions + bugs", "due": "2027-01-14", "done": false },
+      { "task": "Optional Show HN (only if demo instant + technical story ready)", "due": "2027-01-14", "done": false },
+      { "task": "Honest results post on IH/X/Peerlist with real numbers only", "due": "2027-01-15", "done": false },
+      { "task": "Onboard new users; watch spam/moderation; collect consented feedback", "due": "2027-01-16", "done": false }
+    ],
+    "harvest": [
+      { "task": "Outreach wave 2: 30 targeted prospects, one specific observation each", "due": "2027-01-18", "done": false },
+      { "task": "Partner outreach: 10 agencies/web studios (value-first, no affiliate promise)", "due": "2027-01-19", "done": false },
+      { "task": "Publish one useful piece (W4 embed guide + Proof Lab)", "due": "2027-01-20", "done": false },
+      { "task": "Day-30 scorecard + decisions log + next 30 days", "due": "2027-01-22", "done": false }
+    ]
+  },
+  "results": {
+    "status": "not launched",
+    "asOf": null,
+    "productHunt": { "rank": null, "points": null, "comments": null, "note": "TBD — record real values only" },
+    "peerlist": { "result": null, "note": "TBD" },
+    "showHn": { "posted": false, "points": null, "comments": null, "note": "Optional" },
+    "visitsByUtm": { "producthunt": null, "peerlist": null, "indiehackers": null, "linkedin": null, "x": null },
+    "demoStarts": null,
+    "newRegistrations": null,
+    "activatedWorkspaces": null,
+    "liveEmbedsConfirmed": 0,
+    "consentedRealQuotes": 0,
+    "feedbackConversations": 0,
+    "bugsReported": [],
+    "topFeedback": "TBD — only verbatim, consented or public comments"
+  },
+  "postLaunchNotes": "Fill results only with observed data. If a metric is unmeasured, write 'not measured' rather than estimating. Record each significant decision in strategy/decisions.md."
+}

@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "Raveproof 90-Day Content Calendar",
+    "window": "2027-01-04 to 2027-04-04 (13 weeks)",
+    "owner": "content-director",
+    "mixGuardrail": "60% durable/useful, 25% POV/build-in-public, 15% product/launch (review monthly)",
+    "statusVocabulary": ["idea", "briefed", "draft", "edited", "proofed", "visual", "scheduled", "published", "repurposed", "measured", "killed"],
+    "note": "W1-W5 have written assets in content/ and data/*.json (status: proofed/visual = desk-checked, human still publishes). W6-W13 are planned assignments: pillars may have drafts (see pillarDraft) or be briefed later by content-director. Never mark 'published' until a human actually publishes. Shift the whole calendar by whole weeks if launch timing changes."
+  },
+  "weeks": [
+    {
+      "week": 1, "start": "2027-01-04", "end": "2027-01-10", "pillar": "AB",
+      "theme": "The 5 questions that get testimonials people actually read",
+      "pillarTitle": "47 Testimonial Questions That Get Specific, Useful Answers",
+      "pillarDraft": "marketing/content/blog/testimonial-questions.md", "pillarStatus": "draft",
+      "launch": "Free Testimonial Questions Generator goes live; baseline tracking starts",
+      "focus": "Ship the free tool + pillar; start LinkedIn/X/IG cadence; open feedback conversations.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w01", "title": "Approve W1 slate + pillar brief; publish tool to app Worker; baseline scorecard W0", "status": "ready" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w01-li-01", "title": "The worst testimonial question is the one everyone asks", "status": "proofed" },
+        { "day": "Tue", "channel": "X", "ref": "w01-x-01", "title": "Thread: 'Can you write us a testimonial?' -> 3 questions", "status": "proofed" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w01-ig-01", "title": "Carousel (7 slides): Stop asking 'Can you write a testimonial?'", "status": "visual" },
+        { "day": "Thu", "channel": "LinkedIn", "ref": "w01-li-02", "title": "Same customer. Same feedback. Three very different testimonials. (fictional illustrations, labelled)", "status": "proofed" },
+        { "day": "Thu", "channel": "X", "ref": "w01-x-02", "title": "Single: customers don't freeze because they don't care", "status": "proofed" },
+        { "day": "Thu", "channel": "Community", "ref": "w01-rd-01", "title": "Reddit discussion starter (rules + history required) / IH variant", "status": "proofed" },
+        { "day": "Fri", "channel": "Instagram", "ref": "w01-ig-02", "title": "Single: 'Great service!' is not proof. A scene is proof.", "status": "visual" },
+        { "day": "Fri", "channel": "Threads", "ref": "w01-th-01", "title": "Hot take: most testimonials are boring because the request was boring", "status": "proofed" },
+        { "day": "Fri", "channel": "Video", "ref": "v-02-three-questions", "title": "Short script: Stop asking 'can you write a testimonial?' (render optional)", "status": "scripted" },
+        { "day": "Fri", "channel": "Newsletter", "ref": "nl-01", "title": "Proof Notes #1 (send only when an opted-in list + tool exist; else publish adapt as post)", "status": "draft" }
+      ]
+    },
+    {
+      "week": 2, "start": "2027-01-11", "end": "2027-01-17", "pillar": "PB",
+      "theme": "Proof without bloat: why approval comes before applause",
+      "pillarTitle": "Launch kit + 'Proof Without Bloat' manifesto",
+      "pillarDraft": "marketing/content/launch/product-hunt.md", "pillarStatus": "draft",
+      "launch": "Mon Jan 11 Peerlist Launchpad · Wed Jan 13 Product Hunt (15:01 WIB) · Thu Jan 14 optional Show HN · Fri results post",
+      "focus": "Launch week. Every comment answered, feedback over upvotes, no vote asks. Content keeps shipping alongside.",
+      "items": [
+        { "day": "Mon", "channel": "Launch", "ref": "peerlist", "title": "Peerlist Launchpad launch + launch comment", "status": "draft" },
+        { "day": "Mon", "channel": "Community", "ref": "w02-th-01", "title": "Threads: Raveproof is live on Product Hunt today", "status": "proofed" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w02-li-02", "title": "We didn't ship publish-by-default. Here's why that's the whole product.", "status": "visual" },
+        { "day": "Tue", "channel": "X", "ref": "w02-x-02", "title": "Single: proof page shouldn't load a tracker before it loads trust", "status": "visual" },
+        { "day": "Wed", "channel": "Launch", "ref": "product-hunt", "title": "Product Hunt live 15:01 WIB: founder posts edited maker comment; reply within 15 min", "status": "draft" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w02-ig-01", "title": "Carousel/single: Proof, without the bloat (launch)", "status": "visual" },
+        { "day": "Thu", "channel": "Launch", "ref": "show-hn", "title": "Optional Show HN 21:00 WIB (only if demo instant + technical comment ready)", "status": "optional" },
+        { "day": "Thu", "channel": "LinkedIn", "ref": "w02-li-01", "title": "Raveproof is live on Product Hunt today (also post on launch day at 21:00 WIB)", "status": "visual" },
+        { "day": "Thu", "channel": "X", "ref": "w02-x-01", "title": "Launch thread (5 posts) at 21:00 WIB", "status": "visual" },
+        { "day": "Thu", "channel": "Video", "ref": "v-03-loop-reuse", "title": "Post existing 12 s vertical loop with launch caption", "status": "ready-existing-render" },
+        { "day": "Thu", "channel": "LinkedIn", "ref": "w02-li-03", "title": "For agencies: a client's testimonials shouldn't live in a screenshot", "status": "visual" },
+        { "day": "Fri", "channel": "Community", "ref": "ih-results", "title": "Honest results post on Indie Hackers / X (real numbers only; skip if unmeasured)", "status": "planned" },
+        { "day": "Fri", "channel": "Instagram", "ref": "w02-ig-02", "title": "Single/carousel: Embedding shouldn't fight your CSS", "status": "visual" },
+        { "day": "Fri", "channel": "Email", "ref": "ln-01", "title": "Launch announcement — ONLY if an opted-in list exists (none yet); otherwise skip", "status": "draft" }
+      ]
+    },
+    {
+      "week": 3, "start": "2027-01-18", "end": "2027-01-24", "pillar": "PL",
+      "theme": "Anatomy of a testimonial that actually sells",
+      "pillarTitle": "Anatomy of a Testimonial That Actually Sells",
+      "pillarDraft": "marketing/content/blog/anatomy-of-a-great-testimonial.md", "pillarStatus": "draft",
+      "launch": "Proof Lab episode 1; post-launch onboarding + follow-ups (not a second launch)",
+      "focus": "Keep compounding after launch; showcase the Proof Lab series; collect opposites/feedback.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w03", "title": "W3 slate; follow up with launch commenters; log feedback themes", "status": "ready" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w03-li-01", "title": "Your testimonials aren't boring. They're missing five parts.", "status": "visual" },
+        { "day": "Tue", "channel": "X", "ref": "w03-x-01", "title": "Thread: a testimonial that sells has 5 parts", "status": "visual" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w03-ig-01", "title": "Carousel/single: Five parts of a testimonial that sells", "status": "visual" },
+        { "day": "Wed", "channel": "Blog", "ref": "pillar-w03", "title": "Publish anatomy-of-a-great-testimonial (after brand-editor + proof-steward)", "status": "draft" },
+        { "day": "Thu", "channel": "LinkedIn", "ref": "w03-li-02", "title": "The most underrated part of a believable testimonial is the hesitation", "status": "proofed" },
+        { "day": "Thu", "channel": "X", "ref": "w03-x-02", "title": "Single: the best line in a testimonial is rarely the praise", "status": "proofed" },
+        { "day": "Thu", "channel": "Community", "ref": "w03-rd-01", "title": "Reddit discussion: what makes a testimonial persuasive to you? (rules check)", "status": "proofed" },
+        { "day": "Fri", "channel": "Threads", "ref": "w03-th-01", "title": "Unpopular opinion: 'perfect, 10/10' testimonials sound less true than ones with a gripe", "status": "proofed" },
+        { "day": "Fri", "channel": "Video", "ref": "v-05-before-after", "title": "Short script: Same feedback, three testimonials, only one sells", "status": "scripted" }
+      ]
+    },
+    {
+      "week": 4, "start": "2027-01-25", "end": "2027-01-31", "pillar": "OL",
+      "theme": "One line, zero style leaks: embedding a wall anywhere",
+      "pillarTitle": "How to Embed a Testimonial Wall on Any Website",
+      "pillarDraft": "marketing/content/blog/embed-testimonial-wall.md", "pillarStatus": "draft",
+      "launch": "Embed demo spotlight",
+      "focus": "Developer/agency audience. Publish embed guide + troubleshooting checklist; no unverified size claims.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w04", "title": "W4 slate; prep embed guide QA (check CSP/builder caveats)", "status": "ready" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w04-li-01", "title": "One script tag. No style leaks. What actually happens when you embed a wall.", "status": "visual" },
+        { "day": "Tue", "channel": "X", "ref": "w04-x-01", "title": "Thread: why our embed renders inside a Shadow DOM", "status": "visual" },
+        { "day": "Wed", "channel": "Blog", "ref": "pillar-w04", "title": "Publish embed-testimonial-wall (after gates)", "status": "draft" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w04-ig-01", "title": "Carousel: Embed a wall in three steps", "status": "visual" },
+        { "day": "Thu", "channel": "Threads", "ref": "w04-th-01", "title": "Paste-in widgets shouldn't be able to break your CSS", "status": "proofed" },
+        { "day": "Thu", "channel": "Video", "ref": "v-04-embed-shadow-dom", "title": "Short script: One script tag. No style leaks.", "status": "scripted" },
+        { "day": "Fri", "channel": "Community", "ref": "community-w04", "title": "Value post: embed checklist for builders (where allowed; no link if rules forbid)", "status": "planned" }
+      ]
+    },
+    {
+      "week": 5, "start": "2027-02-01", "end": "2027-02-07", "pillar": "AB",
+      "theme": "How to ask for a testimonial: 12 scripts that work",
+      "pillarTitle": "How to Ask for a Testimonial: 12 Copy-Paste Scripts That Get Replies",
+      "pillarDraft": "marketing/content/blog/how-to-ask-for-a-testimonial.md", "pillarStatus": "draft",
+      "launch": "Request scripts swipe file (template) + Proof Notes #2",
+      "focus": "Template-led week; BrightLocal stat with exact citation; sent to templates page + blog.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w05", "title": "W5 slate; verify BrightLocal stat wording + link", "status": "ready" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w05-li-01", "title": "How to ask for a testimonial without making it weird", "status": "visual" },
+        { "day": "Tue", "channel": "X", "ref": "w05-x-01", "title": "Thread: 4 rules for asking for testimonials", "status": "visual" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w05-ig-01", "title": "Carousel/single: Ask for a story, not a summary", "status": "visual" },
+        { "day": "Wed", "channel": "Blog", "ref": "pillar-w05", "title": "Publish how-to-ask-for-a-testimonial + publish testimonial-request-scripts template", "status": "draft" },
+        { "day": "Thu", "channel": "Threads", "ref": "threads-w05", "title": "Question: what's the best testimonial ask you've received?", "status": "planned" },
+        { "day": "Thu", "channel": "Video", "ref": "v-09-free-tool", "title": "Short script: free tool writes your testimonial ask in 20 seconds", "status": "scripted" },
+        { "day": "Fri", "channel": "Newsletter", "ref": "nl-02", "title": "Proof Notes #2: approval before applause (when list exists)", "status": "draft" }
+      ]
+    },
+    {
+      "week": 6, "start": "2027-02-08", "end": "2027-02-14", "pillar": "AL",
+      "theme": "The agency proof kit: one repeatable client deliverable",
+      "pillarTitle": "The Agency Proof Kit: A Repeatable Testimonial Wall for Every Client Site",
+      "pillarDraft": "marketing/content/blog/agency-proof-kit.md", "pillarStatus": "draft",
+      "launch": "Agency waitlist push + 5-10 value-first partner pitches (outreach wave)",
+      "focus": "Agency ICP. Honest about gaps (no team seats, Agency waitlist, no affiliate payout). Stats post from W6 onward.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w06", "title": "W6 slate; build 10-agency shortlist in content/launch/outreach.md tracker", "status": "ready" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w06", "title": "Publish agency-proof-kit (after gates) + hand-off template", "status": "draft" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w06-li-01", "title": "Launch: The Agency Proof Kit", "status": "planned" },
+        { "day": "Wed", "channel": "LinkedIn", "ref": "ev-li-01", "title": "47% won't use a business with <20 reviews (BrightLocal 2026; dated source)", "status": "proofed" },
+        { "day": "Wed", "channel": "X", "ref": "ev-x-01", "title": "What 'free during public beta' means — exactly", "status": "visual" },
+        { "day": "Thu", "channel": "Outreach", "ref": "outreach-wave-1", "title": "Send 5-10 personalised agency/studio emails (value-first, opt-out, 2 touches max)", "status": "planned" },
+        { "day": "Thu", "channel": "Video", "ref": "v-07-agency-client-wall", "title": "Short script: Your next retainer is hiding in your client's approval inbox", "status": "scripted" },
+        { "day": "Fri", "channel": "Email", "ref": "aw-01", "title": "Agency waitlist welcome (only when a list/tool exists)", "status": "draft" }
+      ]
+    },
+    {
+      "week": 7, "start": "2027-02-15", "end": "2027-02-21", "pillar": "OL",
+      "theme": "What cookieless proof analytics can (and can't) tell you",
+      "pillarTitle": "Cookieless Testimonial Analytics: What You Can Measure Without Tracking Anyone",
+      "pillarDraft": "marketing/content/blog/cookieless-testimonial-analytics.md", "pillarStatus": "draft",
+      "launch": "Privacy angle + Indie Hackers technical post (optional)",
+      "focus": "Privacy-first measurement; never say 'GDPR compliant' or 'no cookies anywhere'.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w07", "title": "W7 slate; verify analytics wording against fact sheet (six counters, public surfaces only)", "status": "ready" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w07", "title": "Publish cookieless-testimonial-analytics (after gates)", "status": "draft" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w07-li-01", "title": "Six numbers without tracking a single person", "status": "planned" },
+        { "day": "Wed", "channel": "Instagram", "ref": "ev-ig-01", "title": "Carousel/single: Same proof. Four looks. (themes + plan availability)", "status": "visual" },
+        { "day": "Wed", "channel": "X", "ref": "w07-x-01", "title": "Thread: what cookieless counters can and can't tell you", "status": "planned" },
+        { "day": "Thu", "channel": "Community", "ref": "ih-w07", "title": "Indie Hackers technical post: aggregate analytics model + Cloudflare Worker/D1", "status": "planned" },
+        { "day": "Fri", "channel": "Email", "ref": "nl-03", "title": "Proof Notes #3: one script tag (if sending)", "status": "draft" }
+      ]
+    },
+    {
+      "week": 8, "start": "2027-02-22", "end": "2027-02-28", "pillar": "PL",
+      "theme": "Proof Lab: rebuilding a fictional ceramics studio's wall",
+      "pillarTitle": "Proof Lab teardown: Fern & Field (fictional demo brand)",
+      "pillarDraft": null, "pillarStatus": "planned",
+      "launch": "Open 'real page opt-in audit' invitations + partner follow-ups",
+      "focus": "Teardown series anchor. All demo content labelled fictional/sample. Invite opt-in real pages (never audit without permission).",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w08", "title": "Brief Proof Lab ep.1: Fern & Field teardown; define atoms + screenshots", "status": "planned" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w08", "title": "Draft + publish Proof Lab ep.1", "status": "planned" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w08-li-01", "title": "We rebuilt a fictional ceramics studio's proof page. Here's the before/after.", "status": "planned" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w08-ig-01", "title": "Before/after carousel (demo labelled)", "status": "planned" },
+        { "day": "Thu", "channel": "Video", "ref": "v-01-whatsapp", "title": "Short: Your best testimonial is buried in a WhatsApp chat", "status": "scripted" },
+        { "day": "Fri", "channel": "Community", "ref": "w08-rd-01", "title": "Invite opt-in pages for a public teardown (rules permitting)", "status": "planned" }
+      ]
+    },
+    {
+      "week": 9, "start": "2027-03-01", "end": "2027-03-07", "pillar": "AB",
+      "theme": "Consent, edits and approvals: a practical testimonial policy",
+      "pillarTitle": "Testimonial Consent & Editing Checklist (lead magnet + guide)",
+      "pillarDraft": "marketing/content/templates/testimonial-consent-checklist.md", "pillarStatus": "draft",
+      "launch": "Lead magnet: consent checklist",
+      "focus": "Trust & compliance-adjacent (not legal advice). FTC/BrightLocal only with exact source + date.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w09", "title": "W9 slate; turn consent checklist into blog guide with examples", "status": "planned" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w09", "title": "Publish consent guide + template", "status": "planned" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w09-li-01", "title": "You don't need a lawyer to ask for testimonial permission properly", "status": "planned" },
+        { "day": "Wed", "channel": "X", "ref": "w09-x-01", "title": "Thread: 6 things to confirm before you publish a testimonial", "status": "planned" },
+        { "day": "Thu", "channel": "Community", "ref": "w09-rd-01", "title": "Discussion: how do you handle edits to customer testimonials?", "status": "planned" },
+        { "day": "Fri", "channel": "Video", "ref": "v-08-pending", "title": "Short: Nothing goes live until you approve it", "status": "scripted" }
+      ]
+    },
+    {
+      "week": 10, "start": "2027-03-08", "end": "2027-03-14", "pillar": "AL",
+      "theme": "Local proof: from WhatsApp praise to a page that sells",
+      "pillarTitle": "Local Business Testimonials: From WhatsApp Praise to a Page That Sells",
+      "pillarDraft": "marketing/content/blog/local-business-testimonials.md", "pillarStatus": "draft",
+      "launch": "Local business angle wave",
+      "focus": "Local ICP; no-code emphasis; Google reviews are separate (don't claim replacement).",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w10", "title": "W10 slate; refresh BrightLocal citations; prep local-facing visuals", "status": "ready" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w10", "title": "Publish local-business-testimonials (after gates)", "status": "draft" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w10-li-01", "title": "Your reputation is better than your website suggests", "status": "planned" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w10-ig-01", "title": "Carousel: From WhatsApp praise to a page that sells (demo labelled)", "status": "planned" },
+        { "day": "Thu", "channel": "X", "ref": "w10-x-01", "title": "Single/thread: 5 happy customers, one form link, one wall", "status": "planned" },
+        { "day": "Fri", "channel": "Outreach", "ref": "outreach-wave-2", "title": "10 local studio pitch/franchise? No — 10 local studios or partners, feedback-first", "status": "planned" }
+      ]
+    },
+    {
+      "week": 11, "start": "2027-03-15", "end": "2027-03-21", "pillar": "OL",
+      "theme": "Four themes, one wall: design proof that looks like you",
+      "pillarTitle": "Testimonial wall design: Daylight, Midnight, Editorial, Sunset",
+      "pillarDraft": null, "pillarStatus": "planned",
+      "launch": "Theme gallery carousel",
+      "focus": "Design-led week; plan gating of themes accurate; demo labels on every screenshot.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w11", "title": "Brief design pillar + theme gallery visuals (use demo walls only)", "status": "planned" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w11", "title": "Publish wall design guide", "status": "planned" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w11-li-01", "title": "A wall of love should look like you, not like a widget", "status": "planned" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w11-ig-01", "title": "Carousel: same demo proof, four themes", "status": "planned" },
+        { "day": "Thu", "channel": "Video", "ref": "v-06-product-tour", "title": "Publish product tour film/cut (YouTube long-form reuse)", "status": "scripted-recut" },
+        { "day": "Fri", "channel": "Threads", "ref": "w11-th-01", "title": "Poll/discussion: white/light vs dark wall for a studio site?", "status": "planned" }
+      ]
+    },
+    {
+      "week": 12, "start": "2027-03-22", "end": "2027-03-28", "pillar": "PP",
+      "theme": "One link away: 30 days of beta lessons (honest)",
+      "pillarTitle": "Beta lessons: what we shipped, what broke, what we learned",
+      "pillarDraft": null, "pillarStatus": "planned",
+      "launch": "Build-in-public recap (real numbers only)",
+      "focus": "Radical honesty: real metrics from scorecards; if numbers are tiny, say so and say why.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w12", "title": "W12 slate; pull real scorecard numbers + qualitative feedback themes", "status": "planned" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w12", "title": "Publish beta lessons (real numbers only; 'not measured' is allowed)", "status": "planned" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w12-li-01", "title": "30 days of building Raveproof in public: what actually moved", "status": "planned" },
+        { "day": "Wed", "channel": "Community", "ref": "w12-ih-01", "title": "Indie Hackers: honest retrospective thread", "status": "planned" },
+        { "day": "Thu", "channel": "X", "ref": "w12-x-01", "title": "Thread: 5 things this launch taught me (no fake numbers)", "status": "planned" },
+        { "day": "Fri", "channel": "Newsletter", "ref": "nl-w12", "title": "Proof Notes: beta lessons issue (if sending)", "status": "planned" }
+      ]
+    },
+    {
+      "week": 13, "start": "2027-03-29", "end": "2027-04-04", "pillar": "PL",
+      "theme": "Audit your proof page in 10 minutes + 90-day review",
+      "pillarTitle": "The 10-Point Proof Page Audit",
+      "pillarDraft": "marketing/content/templates/proof-page-audit-checklist.md", "pillarStatus": "draft",
+      "launch": "Quarter review + next 90-day plan",
+      "focus": "Kill/scale decisions; refresh top pages; set next quarter's bets.",
+      "items": [
+        { "day": "Mon", "channel": "Brief", "ref": "brief-w13", "title": "W13 slate; turn audit checklist into pillar + lead magnet; prep quarter review", "status": "planned" },
+        { "day": "Tue", "channel": "Blog", "ref": "pillar-w13", "title": "Publish proof page audit guide + checklist", "status": "planned" },
+        { "day": "Tue", "channel": "LinkedIn", "ref": "w13-li-01", "title": "Audit your testimonial page in 10 minutes: 10 checks", "status": "planned" },
+        { "day": "Wed", "channel": "Instagram", "ref": "w13-ig-01", "title": "Carousel: the 10-point proof page audit", "status": "planned" },
+        { "day": "Thu", "channel": "Review", "ref": "quarter-review", "title": "90-day review: channel kill/scale, real trends, decide next-quarter bets; update decisions.md + master-plan", "status": "planned" },
+        { "day": "Fri", "channel": "Video", "ref": "v-10-honest-pricing", "title": "Short: Why Pro is free during the Raveproof beta", "status": "scripted" }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,8 @@ Raveproof collects customer testimonials with a shareable form, curates them in 
 - **Collection form demo:** <https://raveproof.app-test2.workers.dev/c/fern-and-field-story>
 - **Embed demo:** <https://raveproof.app-test2.workers.dev/embed-demo>
 - **Try the dashboard:** click **Try live demo** on the landing page — creates a temporary "Halcyon Studio (Demo)" workspace that expires after 48 hours.
+- **Free tool:** <https://raveproof.app-test2.workers.dev/tools/testimonial-questions/> — Testimonial Questions Generator (no signup, runs in the browser, nothing stored).
+- **Marketing HQ:** <https://raveproof-hq.app-test2.workers.dev/> — the AI marketing team's dashboard, content library and launch room (noindex, static).
 
 > Public beta: every workspace gets **Pro features unlocked for free** while billing is finished. No card is collected. Pricing and an Agency waitlist are in the app; payment processing is not wired yet.
 
@@ -77,6 +79,9 @@ tests/                Node unit tests + end-to-end integration tests against wra
 scripts/prod-smoke.mjs  Read/write smoke suite for the deployed Worker
 videos/               3 generated promo/product/engaging films + sources and tools
 docs/                 Screenshots from Playwright runs
+public/tools/         Free Testimonial Questions Generator (browser-only, no signup)
+.opencode/            AI marketing team: 18 agents, 10 skills, 12 slash commands
+marketing/            Marketing OS: context, research, strategy, content library, card studio, HQ
 ```
 
 ## API overview
@@ -148,6 +153,57 @@ Three rendered films live in [`videos/`](videos/) (not shipped in the Worker bun
 | [`raveproof-engaging.mp4`](videos/raveproof-engaging.mp4) | 12 s | 1080×1920, 60 fps, H.264 + AAC | Seamless vertical loop: one hero cursor travels through collect → curate → design → embed while the camera pulls out to the whole route |
 
 Sources are plain HTML/Canvas pages rendered frame-by-frame in headless Chromium (`videos/src/*`, `videos/tools/build.mjs`, `videos/tools/render.mjs`). Audio for the product film is mixed with ffmpeg: `house-vibez.mp3` from the local `video-shotcraft` skill assets plus SFX synthesized by [`videos/tools/product-sfx.mjs`](videos/tools/product-sfx.mjs). The `video-shotcraft` skill installation here is incomplete (no reference/template/gallery files), so the product film uses the real-capture Canvas approach instead of its template; the other two films use the `explainer-default` and `explainer-engaging` skills.
+
+## Marketing OS & free tool
+
+Raveproof ships with a complete, working marketing department: **18 OpenCode agents**, **10 skills**, **12 slash commands**, research with receipts, a claims ledger, a 90-day content calendar, a launch room, a content library, a deterministic social-card studio and a dashboard. Everything lives in [`marketing/`](marketing/README.md) and [`.opencode/`](.opencode/).
+
+**Free tool — Testimonial Questions Generator:** [`/tools/testimonial-questions/`](public/tools/testimonial-questions/index.html). Pick who you're asking, what just happened and the format; get a copy-ready ask message, a 3-question short version and the full question set. Runs entirely in the browser — no signup, no email gate, no network calls, nothing stored.
+
+| Free Testimonial Questions Generator | Marketing HQ |
+| --- | --- |
+| ![Questions generator](docs/tool-testimonial-questions-result.png) | ![Marketing HQ](docs/hq-overview.png) |
+
+**What the marketing OS contains**
+
+| Area | What's shipped | Path |
+| --- | --- | --- |
+| Team | 18 agents (Marketing Director, Content Director + 8 content specialists, research, brand, growth, launch, CRO, partnerships, brand-editor, proof-steward) · 10 skills · 12 commands | `.opencode/` |
+| Shared truth | Fact sheet + claims ledger (green/amber/red), brand kit, message house, 4 ICP personas | `marketing/context/` |
+| Research | 13 competitors priced (accessed 23 Dec 2026), content-engine teardowns, 50 hooks, channel playbooks, launch/platform rules, audience/search notes with confidence labels | `marketing/research/` |
+| Strategy | 90-day master plan, content strategy, SEO/AEO strategy, internal battlecards, measurement + UTM taxonomy, 13 experiment cards, 30-day launch plan, decision log | `marketing/strategy/` |
+| Content library | 7 full article drafts (~11.5k words), 3 templates, 33 social posts (LinkedIn 10, X 9, Instagram 8, Threads 4, Reddit 2), 12 emails in 4 sequences, 10 video scripts, launch kit + reply bank + outreach/consent templates | `marketing/content/`, `marketing/data/` |
+| Calendar | 13 weeks (W1 = 4 Jan 2027), 102 slots tied to written assets for W1–W5; Product Hunt anchor Wed 13 Jan 2027 | `marketing/data/calendar.json` |
+| Visuals | 22 rendered social cards in 5 formats (Fraunces + Inter, aubergine/cream, coral highlight) with captions + alt text; HTML studio + renderer | `marketing/studio/`, `marketing/assets/social/` |
+| Dashboard | Raveproof Marketing HQ — tabs for overview, team, research, strategy + launch room, searchable/filterable content library, visual gallery with lightbox, playbook + UTM builder | `marketing/hq/` → `marketing/hq-site/` |
+
+**Run the team** (from the repo root):
+
+```bash
+opencode                     # then e.g. /marketing-brief "plan launch week"
+node marketing/tools/qa.mjs  # data/schema/asset checks + banned-claims scan
+```
+
+`/content-week`, `/blog-post`, `/social-pack`, `/repurpose`, `/email-flow`, `/video-script`, `/launch-war-room`, `/proof-check`, `/growth-review`, `/landing-audit`, `/design-cards` are also available. Working from the parent `projects/` folder? Run `node marketing/tools/install-agents.mjs` (from `raveproof/`) to sync `.opencode/` there.
+
+**Rebuild assets**
+
+```bash
+node marketing/studio/render-cards.mjs   # cards.json -> PNGs + captions.md (needs Playwright Chromium)
+node marketing/tools/build-hq.mjs        # data + template -> marketing/hq-site/index.html
+npx wrangler deploy -c marketing/hq-site/wrangler.jsonc   # deploy HQ as its own static Worker
+```
+
+**Honest status & guardrails**
+
+- **Nothing in the library has been published or sent yet.** No social posts, emails, Product Hunt page, directory submissions or outreach have gone out; `data/launch.json`, `scorecards.md` and `signals.md` start empty/zero and may only be filled with observed data.
+- **No marketing blog routes are implemented** for the 7 article drafts; the free tool is the only marketing page on the Worker. A stable domain/static marketing site is recommended before serious SEO.
+- **No fabricated proof, ever.** Fern & Field and Halcyon Studio are fictional demo brands and labelled as such in every card, caption and screenshot. There are no real customer testimonials or logos yet, and none are claimed.
+- **Facts stay exact:** Free $0 plan (1 wall/1 form/25 testimonials); during public beta Pro-level features/limits are unlocked free while billing isn't wired — no card, no billing date promised; Pro lists at $19/mo and Agency at $49/mo (waitlist only) when billing opens. Public walls and embeds use cookieless aggregate counts only; the dashboard uses a session cookie for login. Video is YouTube/Vimeo links (Pro; unlocked in beta) — no native recording or upload.
+- **Research limits:** competitor pricing/features were verified on vendor pages on 23 Dec 2026 (a few flagged/blocked; see `marketing/research/README.md`). The audience/SEO note is a partial synthesis — no keyword volumes or SERPs were collected, so search clusters and personas are labelled hypotheses until Search Console data and real interviews exist.
+- **QA** (`marketing/tools/qa.mjs`) validates JSON, references, rendered PNG dimensions and scans publishable copy for banned claims; it is a smoke alarm, not a replacement for the `proof-steward` gate and human review. The marketing README has the full gap list.
+
+Full documentation: [`marketing/README.md`](marketing/README.md) · [`marketing/research/README.md`](marketing/research/README.md) · [`marketing/strategy/master-plan.md`](marketing/strategy/master-plan.md).
 
 ## Roadmap
 

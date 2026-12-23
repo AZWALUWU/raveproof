@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Testimonial Questions Generator — Raveproof</title>
+<meta name="description" content="A free, no-signup tool that turns who you're asking and what happened into testimonial questions people can actually answer. Nothing is stored." />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#130E1A" />
+<style>
+  @font-face { font-family: "Fraunces"; src: url("./fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("./fonts/fraunces-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("./fonts/inter-var.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+  :root {
+    --ink: #130E1A; --ink-2: #1B1225; --panel: #221830; --cream: #FFF6EC; --paper: #FFF9F2;
+    --mist: #C9BDD9; --faint: #9B8DB0; --coral: #FF3D6E; --tangerine: #FF8A3D;
+    --grad: linear-gradient(120deg, #FF3D6E, #FF8A3D);
+    --line: rgba(255, 246, 236, .12); --shadow: 0 30px 80px -40px rgba(0, 0, 0, .65);
+    --sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; min-width: 320px; color: var(--cream); font-family: var(--sans); line-height: 1.55;
+    background:
+      radial-gradient(900px 500px at 85% -5%, rgba(255, 61, 110, .22), transparent 60%),
+      radial-gradient(700px 480px at 5% 20%, rgba(139, 92, 246, .18), transparent 65%),
+      radial-gradient(rgba(255, 246, 236, .07) 1px, transparent 1px) 0 0 / 26px 26px,
+      var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  button, select, input { font: inherit; }
+  :focus-visible { outline: 3px solid #FFD166; outline-offset: 3px; border-radius: 8px; }
+  .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; letter-spacing: -.03em; font-size: 1.08rem; }
+  .brand svg { width: 30px; height: 30px; border-radius: 9px; }
+  .top a.back { color: var(--mist); text-decoration: none; font-size: .86rem; font-weight: 600; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); }
+  .top a.back:hover { color: var(--cream); border-color: rgba(255, 246, 236, .3); }
+  .hero { padding: 34px 0 22px; max-width: 820px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--mist); }
+  .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--grad); display: inline-block; }
+  h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(2.35rem, 5.8vw, 4.4rem); line-height: .98; letter-spacing: -.035em; text-wrap: balance; }
+  h1 em { font-style: italic; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { margin: 20px 0 0; max-width: 640px; color: var(--mist); font-size: clamp(1rem, 1.7vw, 1.16rem); line-height: 1.6; }
+  .hero-points { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 20px 0 0; padding: 0; list-style: none; color: var(--mist); font-size: .84rem; }
+  .hero-points li { display: inline-flex; align-items: center; gap: 7px; }
+  .hero-points li::before { content: "✓"; color: var(--coral); font-weight: 800; }
+
+  .workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 22px; align-items: start; padding-bottom: 30px; }
+  @media (max-width: 880px) { .workspace { grid-template-columns: 1fr; } }
+  .card { border: 1px solid var(--line); border-radius: 26px; background: linear-gradient(180deg, rgba(255, 246, 236, .065), rgba(255, 246, 236, .025)); box-shadow: var(--shadow); }
+  form.builder { padding: clamp(20px, 3vw, 30px); display: grid; gap: 22px; }
+  fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend { padding: 0; margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; font-weight: 800; letter-spacing: -.01em; font-size: .98rem; }
+  legend span.n { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: rgba(255, 61, 110, .16); color: #FF8BA6; font-size: .72rem; font-weight: 800; }
+  .hint { margin: 0 0 11px; color: var(--mist); font-size: .84rem; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { position: relative; display: inline-flex; }
+  .pill input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+  .pill span { display: inline-flex; align-items: center; gap: 6px; padding: 10px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--mist); font-size: .86rem; font-weight: 600; line-height: 1.2; transition: border-color .15s, background .15s, color .15s, transform .15s; }
+  .pill input:hover + span { border-color: rgba(255, 246, 236, .32); color: var(--cream); }
+  .pill input:checked + span { border-color: transparent; background: var(--grad); color: #1C0F17; box-shadow: 0 8px 22px -12px rgba(255, 61, 110, .8); }
+  .pill input:focus-visible + span { outline: 3px solid #FFD166; outline-offset: 3px; }
+  .pill input:active + span { transform: scale(.98); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding-top: 2px; }
+  .btn { appearance: none; border: 0; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 19px; border-radius: 999px; font-weight: 800; font-size: .9rem; letter-spacing: -.01em; text-decoration: none; transition: transform .15s, filter .15s, border-color .15s; min-height: 46px; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .btn-primary { background: var(--grad); color: #1C0F17; box-shadow: 0 18px 38px -20px rgba(255, 61, 110, .85); }
+  .btn-ghost { background: transparent; color: var(--cream); border: 1px solid var(--line); }
+  .btn-ghost:hover { border-color: rgba(255, 246, 236, .35); }
+  .btn-paper { background: var(--ink); color: var(--cream); }
+  .btn-sm { padding: 9px 13px; min-height: 38px; font-size: .8rem; }
+  .fineprint { margin: 0; color: var(--faint); font-size: .78rem; }
+
+  .result { padding: clamp(20px, 3vw, 30px); min-height: 320px; }
+  .result .placeholder { display: grid; gap: 14px; place-items: start; color: var(--mist); }
+  .result .placeholder .big { font-family: var(--serif); font-size: 1.7rem; line-height: 1.1; color: var(--cream); letter-spacing: -.02em; max-width: 360px; }
+  .result .placeholder .mini { display: flex; flex-wrap: wrap; gap: 6px; }
+  .result .placeholder .mini span { border: 1px dashed rgba(255, 246, 236, .18); border-radius: 10px; padding: 6px 10px; font-size: .76rem; color: var(--faint); }
+  .result-empty-art { width: 100%; display: flex; gap: 8px; align-items: flex-end; margin-top: 4px; }
+  .result-empty-art b { display: block; flex: 1; border-radius: 12px 12px 6px 6px; background: rgba(255, 246, 236, .07); border: 1px solid var(--line); height: 46px; }
+  .result-empty-art b:nth-child(2) { height: 78px; background: linear-gradient(160deg, rgba(255, 61, 110, .32), rgba(255, 138, 61, .16)); border-color: rgba(255, 61, 110, .35); }
+  .result-empty-art b:nth-child(3) { height: 58px; }
+  .result-empty-art b:nth-child(4) { height: 34px; }
+  .result-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .result-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(1.55rem, 2.6vw, 2rem); letter-spacing: -.025em; line-height: 1.05; }
+  .tag { display: inline-flex; flex-wrap: wrap; gap: 5px; }
+  .tag span { font-size: .7rem; font-weight: 700; color: #FFC7A8; background: rgba(255, 138, 61, .13); border: 1px solid rgba(255, 138, 61, .28); border-radius: 999px; padding: 4px 9px; }
+  .out-block { border-top: 1px solid var(--line); padding-top: 15px; margin-top: 15px; }
+  .out-block:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  .out-block-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 9px; }
+  .out-block h3 { margin: 0; font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--mist); }
+  .copy-btn { appearance: none; border: 1px solid var(--line); background: transparent; color: var(--mist); border-radius: 999px; cursor: pointer; font-size: .74rem; font-weight: 700; padding: 5px 10px; min-height: 32px; }
+  .copy-btn:hover { color: var(--cream); border-color: rgba(255, 246, 236, .35); }
+  .copy-btn.done { color: #9FF0C7; border-color: rgba(61, 220, 151, .4); }
+  .ask-script { margin: 0; padding: 14px 16px; border-radius: 14px; background: var(--paper); color: #2B1F33; white-space: pre-wrap; font-size: .92rem; line-height: 1.55; box-shadow: 0 14px 30px -24px rgba(0, 0, 0, .8); }
+  ol.qs { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; counter-reset: q; }
+  ol.qs li { counter-increment: q; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: start; border: 1px solid var(--line); border-radius: 14px; padding: 11px 13px; background: rgba(255, 246, 236, .03); font-size: .93rem; line-height: 1.45; color: var(--cream); }
+  ol.qs li::before { content: counter(q); display: grid; place-items: center; width: 24px; height: 24px; border-radius: 8px; background: rgba(255, 61, 110, .15); color: #FF9AB2; font-weight: 800; font-size: .74rem; }
+  .note { margin: 0; color: var(--mist); font-size: .86rem; line-height: 1.55; }
+  .result-footer { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+
+  .cta { margin: 8px 0 0; border-radius: 26px; padding: clamp(22px, 4vw, 34px); background: linear-gradient(135deg, #2A1630, #1A1027 62%, #231126); border: 1px solid rgba(255, 61, 110, .26); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .9fr); gap: 20px; align-items: center; box-shadow: var(--shadow); }
+  @media (max-width: 760px) { .cta { grid-template-columns: 1fr; } }
+  .cta h2 { margin: 0 0 10px; font-family: var(--serif); font-weight: 600; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.04; letter-spacing: -.025em; }
+  .cta p { margin: 0; color: var(--mist); max-width: 560px; font-size: .96rem; }
+  .cta .cta-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+  .cta .demo-links { display: grid; gap: 8px; }
+  .cta .demo-links a { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-decoration: none; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255, 246, 236, .04); font-weight: 700; font-size: .88rem; }
+  .cta .demo-links a:hover { border-color: rgba(255, 246, 236, .32); background: rgba(255, 246, 236, .07); }
+  .cta .demo-links a small { display: block; color: var(--faint); font-weight: 500; font-size: .74rem; margin-top: 2px; }
+  .cta .demo-links a span.arrow { color: var(--coral); font-weight: 800; }
+  .why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 34px 0 10px; }
+  @media (max-width: 760px) { .why { grid-template-columns: 1fr; } }
+  .why article { padding: 18px; border-radius: 18px; border: 1px solid var(--line); background: rgba(255, 246, 236, .025); }
+  .why h3 { margin: 0 0 6px; font-size: .95rem; font-weight: 800; letter-spacing: -.01em; }
+  .why p { margin: 0; color: var(--mist); font-size: .86rem; }
+  .why .num { display: inline-block; margin-bottom: 9px; font-size: .68rem; font-weight: 800; letter-spacing: .14em; color: #FFAE85; }
+  footer.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 30px 0 40px; margin-top: 24px; border-top: 1px solid var(--line); color: var(--faint); font-size: .8rem; }
+  footer.foot a { color: var(--mist); text-decoration: none; border-bottom: 1px solid rgba(255, 246, 236, .2); }
+  footer.foot a:hover { color: var(--cream); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  @media print {
+    body { background: #fff; color: #1B1225; }
+    .top a.back, form.builder, .cta .cta-actions, .why, footer.foot, .copy-btn, .result-footer { display: none !important; }
+    .workspace { grid-template-columns: 1fr; } .card { border-color: #ddd; background: #fff; box-shadow: none; color: #1B1225; }
+    .result-head h2, ol.qs li { color: #1B1225; } .tag span { color: #1B1225; border-color: #ccc; background: #f5f5f5; } .out-block h3, .note { color: #444; }
+    ol.qs li { border-color: #ddd; background: #fff; } ol.qs li::before { background: #f1e6ee; color: #8f1d3d; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" aria-label="Raveproof home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF3D6E"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#g)"/><path d="M14 22a8 8 0 0 1 8-8h20a8 8 0 0 1 8 8v14a8 8 0 0 1-8 8H30l-9 8v-8h-1a6 6 0 0 1-6-6z" fill="#fff"/><path d="M32 37.5c-5.8-3.4-9.5-6.6-9.5-10.9 0-3 2.3-5.1 5-5.1 1.9 0 3.5 1 4.5 2.6 1-1.6 2.6-2.6 4.5-2.6 2.7 0 5 2.1 5 5.1 0 4.3-3.7 7.5-9.5 10.9z" fill="#FF3D6E"/></svg>
+      Raveproof
+    </a>
+    <a class="back" href="/">← Back to Raveproof</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="h1">
+      <p class="eyebrow"><i></i> Free tool · No signup · Nothing stored</p>
+      <h1 id="h1">Questions that get testimonials people <em>actually read.</em></h1>
+      <p class="lede">"Great service!" is not proof. Tell this tool who you're asking and what just happened, and it builds a short, specific set of questions — plus the message to send with them.</p>
+      <ul class="hero-points">
+        <li>Runs in your browser</li>
+        <li>No email gate</li>
+        <li>Copy-paste ready</li>
+      </ul>
+    </section>
+
+    <section class="workspace" aria-label="Question builder">
+      <form class="card builder" id="builder" novalidate>
+        <fieldset>
+          <legend><span class="n">1</span> Who are you asking?</legend>
+          <div class="pills" id="personaPills"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">2</span> What just happened?</legend>
+          <p class="hint">Pick the moment that fits. It changes the opener and one extra question.</p>
+          <div class="pills" id="momentPills"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="n">3</span> What do you need back?</legend>
+          <div class="pills" id="formatPills"></div>
+        </fieldset>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit" id="generateBtn">Build my question set <span aria-hidden="true">→</span></button>
+          <button class="btn btn-ghost" type="reset" id="resetBtn">Start over</button>
+        </div>
+        <p class="fineprint">Nothing you type or choose leaves this page. No account, no email, no cookies.</p>
+      </form>
+
+      <section class="card result" id="result" aria-live="polite" aria-atomic="false">
+        <div class="placeholder" id="placeholder">
+          <span class="tag"><span>Your set appears here</span></span>
+          <p class="big">Good questions do the heavy lifting.</p>
+          <p class="note">Most people want to help — they just freeze at "can you write a testimonial?" A few sharp questions fix that. Pick your options and hit <strong>Build my question set</strong>.</p>
+          <div class="result-empty-art" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div>
+        <h2 id="cta-title">Turn answers into a wall of love.</h2>
+        <p>Raveproof gives you one link to collect testimonials, an approval inbox where you decide what goes live, and a themed wall you can host or embed anywhere. Free during public beta — Pro features are unlocked free while billing is finished. No card.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="/">Start free <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="/embed-demo">See the embed demo</a>
+        </div>
+      </div>
+      <div class="demo-links" aria-label="Demo links">
+        <a href="/c/fern-and-field-story" target="_blank" rel="noopener">
+          <span>Try the demo form<small>Fictional demo brand: Fern &amp; Field</small></span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="/w/fern-and-field" target="_blank" rel="noopener">
+          <span>See a demo wall<small>Sample content · Daylight theme</small></span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="/w/fern-and-field-stories" target="_blank" rel="noopener">
+          <span>See the Editorial theme<small>Same fictional demo brand</small></span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="why" aria-label="Why these questions work">
+      <article>
+        <span class="num">01</span>
+        <h3>Story before summary</h3>
+        <p>"What was going on before?" gives a prospect something to recognise. "Great service!" gives them nothing to hold on to.</p>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <h3>Specifics beat adjectives</h3>
+        <p>A moment, a detail, a before-and-after. One concrete sentence is worth more than a paragraph of praise.</p>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <h3>Permission is part of the ask</h3>
+        <p>Tell people you'll only publish what they approve. It makes saying yes easier — and it's the decent way to do it.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Free tool by <a href="/">Raveproof</a> — testimonials that sell, minus the bloat.</span>
+    <span>No signup. No tracking. Nothing saved.</span>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const OPTIONS = {
+    persona: {
+      coach:  { label: "Coach / course creator", customer: "client", before: "before we started working together", during: "our work together", after: "after we started working together" },
+      agency: { label: "Agency / freelancer", customer: "client", before: "before the project started", during: "the project", after: "after the project launched" },
+      saas:   { label: "SaaS / product founder", customer: "user", before: "before you started using it", during: "your first weeks using it", after: "since you started using it" },
+      local:  { label: "Local business / studio", customer: "customer", before: "before your first visit", during: "your visit", after: "since your first visit" },
+      other:  { label: "Something else", customer: "customer", before: "before we worked together", during: "working together", after: "after we worked together" }
+    },
+    moment: {
+      delivered: { label: "We just wrapped up", opener: "Now that {during} is wrapped up, I'd love to ask a small favour." },
+      win:       { label: "They just told me about a win", opener: "You mentioned a win the other day — congratulations. I'd love to hear the story properly." },
+      repeated:  { label: "They came back / renewed / referred", opener: "You came back (or sent someone our way) — thank you. It made me curious." },
+      quiet:     { label: "They've been happy for a while", opener: "You've been with us for a while and I realised I've never actually asked about your experience." },
+      praised:   { label: "They praised us in a chat or review", opener: "You said something kind about us the other day, and it made my day. Would you be up for making it useful to someone else?" }
+    },
+    format: {
+      wall:     { label: "Short wall quote", plural: "2–4 sentences" },
+      detailed: { label: "Detailed testimonial", plural: "a paragraph or two" },
+      video:    { label: "Video (YouTube/Vimeo link)", plural: "a 30–60 second phone video" },
+      case:     { label: "Mini case study", plural: "a few short notes" }
+    }
+  };
+  const MOMENT_EXTRAS = {
+    delivered: "What was the most useful part of {during} — and what did you almost expect to go wrong?",
+    win: "What was the win, and what did it take to get there? (A number or a date is great if you're comfortable sharing it.)",
+    repeated: "What made you come back or recommend us instead of looking elsewhere?",
+    quiet: "What has kept you around — and what would you tell a friend who was on the fence?",
+    praised: "What was going on when you reached out or left that note? What had you tried before?"
+  };
+  const PERMISSION = "If you're comfortable, can we quote this with your name and role on our website and social pages? We'll only publish what you approve, and you can change your mind anytime.";
+
+  const fmt = (tpl, p) => tpl.replaceAll("{during}", p.during).replaceAll("{before}", p.before).replaceAll("{after}", p.after).replaceAll("{customer}", p.customer);
+
+  function buildQuestions(keys) {
+    const p = OPTIONS.persona[keys.persona], m = OPTIONS.moment[keys.moment];
+    const short = [
+      "What was going on " + p.before + " — what were you trying to fix or get done?",
+      "What changed " + p.after + "? One specific example is perfect.",
+      "Who would you recommend this to, and what would you tell them?"
+    ];
+    if (keys.format === "video") {
+      const beats = [
+        "Who you are and what you do (10 seconds).",
+        "The problem " + p.before + " — what you tried and what wasn't working (15 seconds).",
+        "What changed " + p.after + ", with one specific moment or detail (15–25 seconds).",
+        "Who you'd recommend this to, and one line for someone on the fence (10–15 seconds)."
+      ];
+      return {
+        short,
+        beats,
+        full: null,
+        note: "Keep it to 30–60 seconds, film on a phone in a quiet room with light on your face, and don't read a script — bullet points are fine. Upload it to YouTube or Vimeo (unlisted works) and send the link."
+      };
+    }
+    if (keys.format === "case") {
+      return {
+        short,
+        full: [
+          "What was going on " + p.before + " — the situation, the goal, and what you'd tried?",
+          "What made you decide to say yes to us?",
+          "What happened " + p.after + "? Walk me through one specific moment or result.",
+          "If you're comfortable sharing a concrete number — time saved, revenue, reach, dates — what would that be?",
+          "What was the most useful part of " + p.during + ", and what would you change?",
+          "What almost stopped you from saying yes?",
+          "Who would you recommend this to, and what would you tell them?",
+          PERMISSION
+        ],
+        note: "A mini case study works best with one concrete number or dated result. If they don't have one, ask for a specific moment instead — never push them to invent a figure."
+      };
+    }
+    if (keys.format === "detailed") {
+      return {
+        short,
+        full: [
+          "What was going on " + p.before + " — what were you trying to fix or get done?",
+          "What made you decide to say yes to us?",
+          "What changed " + p.after + "? Give me one specific example if you can.",
+          fmt(MOMENT_EXTRAS[keys.moment], p),
+          "What was the most useful part of " + p.during + ", and is there anything you'd improve?",
+          "What almost stopped you from saying yes?",
+          "Who would you recommend this to, and what would you tell them?",
+          PERMISSION
+        ],
+        note: "Question 5 ('is there anything you'd improve?') makes the praise believable. Leave it in."
+      };
+    }
+    return {
+      short,
+      full: [
+        "What was going on " + p.before + " — what were you trying to fix or get done?",
+        fmt(MOMENT_EXTRAS[keys.moment], p),
+        "What changed " + p.after + "? One specific example is perfect.",
+        "What was the most useful part of " + p.during + "?",
+        "Who would you recommend this to, and what would you tell them?",
+        PERMISSION
+      ],
+      note: "For a wall quote, 2–4 sentences is plenty. Ask for the short version first; if they send something great, invite them to expand for a longer piece."
+    };
+  }
+
+  function buildAsk(keys) {
+    const p = OPTIONS.persona[keys.persona], m = OPTIONS.moment[keys.moment], f = OPTIONS.format[keys.format];
+    const formatLines = {
+      wall: "Just two or three sentences about what was going on before and what changed.",
+      detailed: "Just a short paragraph or two — where you started, what changed, and who you'd point to us.",
+      video: "A 30–60 second phone video. I'll send a few prompts; you can upload it to YouTube or Vimeo (unlisted is fine) and send me the link.",
+      case: "Just a few notes on the before, the after, and what you'd tell someone in your shoes."
+    };
+    return "Hi [name],\n\n" + fmt(m.opener, p) + "\n\nI'm pulling together a few honest words from " + p.customer + "s I've worked with, and yours would mean a lot. No polished essay needed — " + formatLines[keys.format] + "\n\nWant me to send a few questions to make it easy?\n\nI'll only publish what you're happy with, and you can change your mind anytime.\n\nThanks,\n[Your name]";
+  }
+
+  function mountPills(groupId, group, defaultKey) {
+    const el = document.getElementById(groupId);
+    el.innerHTML = Object.entries(OPTIONS[group]).map(([key, o]) =>
+      `<label class="pill"><input type="radio" name="${group}" value="${key}"${key === defaultKey ? " checked" : ""} /><span>${o.label}</span></label>`
+    ).join("");
+  }
+  mountPills("personaPills", "persona", "coach");
+  mountPills("momentPills", "moment", "delivered");
+  mountPills("formatPills", "format", "wall");
+
+  const form = document.getElementById("builder");
+  const result = document.getElementById("result");
+  const placeholder = document.getElementById("placeholder");
+  let lastOutput = null;
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function list(items, cls) {
+    return `<ol class="qs ${cls || ""}">${items.map(t => `<li>${esc(t)}</li>`).join("")}</ol>`;
+  }
+
+  async function copyText(text, btn) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
+      else {
+        const ta = document.createElement("textarea");
+        ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+      }
+      const old = btn.textContent; btn.textContent = "Copied ✓"; btn.classList.add("done");
+      setTimeout(() => { btn.textContent = old; btn.classList.remove("done"); }, 1600);
+    } catch (e) {
+      btn.textContent = "Select & copy"; btn.title = "Clipboard unavailable — select the text manually.";
+    }
+  }
+
+  function render() {
+    const keys = {
+      persona: form.persona.value,
+      moment: form.moment.value,
+      format: form.format.value
+    };
+    const p = OPTIONS.persona[keys.persona], m = OPTIONS.moment[keys.moment], f = OPTIONS.format[keys.format];
+    const q = buildQuestions(keys);
+    const ask = buildAsk(keys);
+    lastOutput = { keys, q, ask };
+
+    let html = `
+      <div class="result-head">
+        <h2>Your question set</h2>
+        <div class="tag"><span>${esc(p.label)}</span><span>${esc(m.label)}</span><span>${esc(f.label)}</span></div>
+      </div>
+      <div class="out-block">
+        <div class="out-block-head"><h3>The ask · copy &amp; personalise</h3><button class="copy-btn" type="button" data-copy="ask">Copy</button></div>
+        <p class="ask-script" id="askText">${esc(ask)}</p>
+      </div>`;
+
+    if (keys.format === "video") {
+      html += `
+      <div class="out-block">
+        <div class="out-block-head"><h3>Recording brief · 4 beats</h3><button class="copy-btn" type="button" data-copy="short">Copy</button></div>
+        ${list(q.short)}
+      </div>
+      <div class="out-block">
+        <div class="out-block-head"><h3>What to say · 30–60 seconds</h3><button class="copy-btn" type="button" data-copy="full">Copy</button></div>
+        ${list(q.beats)}
+        <p class="note" style="margin-top:10px">${esc(q.note)}</p>
+      </div>`;
+    } else {
+      html += `
+      <div class="out-block">
+        <div class="out-block-head"><h3>Short version · if they're busy (3 questions)</h3><button class="copy-btn" type="button" data-copy="short">Copy</button></div>
+        ${list(q.short)}
+      </div>
+      <div class="out-block">
+        <div class="out-block-head"><h3>Full set · ${q.full.length} questions</h3><button class="copy-btn" type="button" data-copy="full">Copy</button></div>
+        ${list(q.full)}
+        <p class="note" style="margin-top:10px">${esc(q.note)}</p>
+      </div>`;
+    }
+
+    html += `
+      <div class="out-block">
+        <div class="out-block-head"><h3>Use with Raveproof</h3></div>
+        <p class="note">Paste the prompt on your form's intro or send it before sharing your link. Submissions land as <strong>pending</strong>; you approve, hide or feature every word before it goes live.</p>
+      </div>
+      <div class="result-footer">
+        <button class="btn btn-paper btn-sm" type="button" id="copyAll">Copy everything</button>
+        <button class="btn btn-ghost btn-sm" type="button" onclick="window.print()">Print / save as PDF</button>
+      </div>`;
+
+    result.innerHTML = html;
+    result.dataset.filled = "1";
+
+    // Copy handlers
+    result.querySelectorAll("[data-copy]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const kind = btn.dataset.copy;
+        let text = "";
+        if (kind === "ask") text = ask;
+        else if (kind === "short") text = (q.beats || q.short).map((t, i) => `${i + 1}. ${t}`).join("\n");
+        else text = (q.beats || q.full).map((t, i) => `${i + 1}. ${t}`).join("\n");
+        copyText(text, btn);
+      });
+    });
+    const allBtn = document.getElementById("copyAll");
+    if (allBtn) allBtn.addEventListener("click", () => {
+      const listText = (q.beats || q.full).map((t, i) => `${i + 1}. ${t}`).join("\n");
+      const shortText = (q.beats ? q.short : q.short).map((t, i) => `${i + 1}. ${t}`).join("\n");
+      const text = `TESTIMONIAL QUESTIONS — ${p.label} · ${f.label}\n\nTHE ASK\n${ask}\n\nSHORT VERSION\n${shortText}\n\n${q.beats ? "RECORDING BRIEF" : "FULL SET"}\n${listText}${q.note ? "\n\nNOTE\n" + q.note : ""}\n\nGenerated with Raveproof's free Testimonial Questions Generator — https://raveproof.app-test2.workers.dev/tools/testimonial-questions/`;
+      copyText(text, allBtn);
+    });
+
+    if (window.matchMedia("(max-width: 880px)").matches) {
+      result.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  form.addEventListener("submit", e => { e.preventDefault(); render(); });
+  form.addEventListener("reset", () => {
+    // radios revert on reset event before timeout; restore placeholder after browser resets
+    setTimeout(() => {
+      result.innerHTML = ""; result.appendChild(placeholder); delete result.dataset.filled;
+    }, 0);
+  });
+})();
+</script>
+</body>
+</html>
