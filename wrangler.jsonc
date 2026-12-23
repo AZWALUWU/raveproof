@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "raveproof",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/w/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "raveproof-db",
+      "database_id": "c1d0cf96-8393-43eb-b4b0-a3bb9ad6d38e",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
