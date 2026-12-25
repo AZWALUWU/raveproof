@@ -1,0 +1,39 @@
+{
+  "source": "Snapshot of the brand kit (synced 2026-12-25)",
+  "tagline": "Testimonials that sell, minus the bloat.",
+  "voice": {
+    "personality": "The sharp friend who ships things. Plain-spoken, specific, quietly confident, a little dry, generous with what they know. Never a hype marketer, guru or corporate brochure.",
+    "principles": [
+      "Say the real thing: concrete nouns, product specifics, no generic SaaS sentences.",
+      "Short sentences carry weight; one idea per paragraph.",
+      "Dry wit, never cutesy; no emoji confetti.",
+      "Generous, not preachy: give something usable even if the reader never signs up.",
+      "Calm confidence: no hype words, no fake urgency, no over-promising."
+    ],
+    "preferredWords": ["testimonials", "kind words", "proof", "wall of love", "collect", "curate", "approve", "feature", "hide", "embed", "one line", "hosted wall", "inbox", "pending", "honest", "cookieless", "aggregate", "small", "focused", "calm", "bloat-free", "beta", "unlocked"],
+    "avoidWords": ["revolutionize", "game-changer", "cutting-edge", "seamless", "seamlessly", "robust", "empower", "elevate", "unlock the power", "supercharge", "10x", "skyrocket", "explode your sales", "in today's fast-paced world", "the ultimate guide", "trusted by thousands", "no-brainer", "growth hacking", "crush it", "ninja", "rockstar", "guru", "effortless", "automagically", "insane", "crazy results", "guaranteed"],
+    "style": [
+      "Sentence case for headlines and buttons.",
+      "Max one em dash per paragraph; prefer plain commas or periods.",
+      "Numerals for most numbers (1 link, 25 testimonials, 48 hours).",
+      "Product name always Raveproof (one word, capital R).",
+      "Label demo brands as fictional demo brands whenever shown."
+    ]
+  },
+  "palette": {
+    "ink": "#130E1A",
+    "inkSoft": "#1C0F17",
+    "cream": "#FFF6EC",
+    "coral": "#FF3D6E",
+    "coralSoft": "#FF6B8E",
+    "tangerine": "#FF8A3D",
+    "tangerineSoft": "#FFB36B",
+    "violet": "#8B5CF6",
+    "mint": "#3DDC97",
+    "paper": "#F7EFE5",
+    "paperLight": "#FFF9F2",
+    "sage": "#3F6B5A"
+  },
+  "gradient": "linear-gradient(120deg, #FF3D6E, #FF8A3D)",
+  "fonts": { "display": "Fraunces", "body": "Inter" }
+}

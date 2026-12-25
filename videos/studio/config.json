@@ -1,0 +1,49 @@
+{
+  "timezone": "+07:00",
+  "siteBaseUrl": "https://raveproof.app-test2.workers.dev",
+  "daily": { "videosPerAccount": 4, "blogPosts": 4 },
+  "accounts": [
+    {
+      "id": "raveproof",
+      "name": "Raveproof",
+      "handle": "@raveproof",
+      "accent": "#FF3D6E",
+      "angle": "Product tips, feature spotlights and honest behind-the-scenes lessons for small teams collecting testimonials.",
+      "platforms": ["youtube", "tiktok", "instagram"]
+    },
+    {
+      "id": "proof-lab",
+      "name": "Proof Lab",
+      "handle": "@proof.lab",
+      "accent": "#6C4CF1",
+      "angle": "Practical social-proof and customer-story tips for solo founders, local businesses and agencies.",
+      "platforms": ["youtube", "tiktok", "instagram"]
+    }
+  ],
+  "posting": {
+    "live": false,
+    "windowStartHour": 7,
+    "windowEndHour": 22,
+    "accountOffsetMinutes": 20,
+    "platformDelayMinutes": { "youtube": 0, "tiktok": 5, "instagram": 10 },
+    "privacy": { "youtube": "public", "tiktok": "SELF_ONLY", "instagram": "PUBLISHED" }
+  },
+  "render": { "fps": 30, "subframes": 2, "workers": 4, "minDuration": 8, "maxDuration": 70 },
+  "ai": { "enabled": true, "command": "opencode", "timeoutMs": 60000, "maxFixAttempts": 2, "blogAgent": "", "videoAgent": "" },
+  "notifications": { "desktop": true, "webhookUrl": "", "notifyOnSuccess": true, "notifyOnFailure": true },
+  "research": {
+    "enabled": true,
+    "timeoutMs": 15000,
+    "accounts": {
+      "raveproof": {
+        "seeds": ["testimonial software", "how to collect testimonials"],
+        "baseHashtags": ["testimonials", "testimonialtips", "socialproof", "smallbusiness", "marketing"]
+      },
+      "proof-lab": {
+        "seeds": ["how to ask for testimonials", "social proof small business"],
+        "baseHashtags": ["socialproof", "smallbusiness", "customerstories", "testimonialtips", "marketingtips"]
+      }
+    }
+  },
+  "blog": { "enabled": true, "publishToSite": true, "deploy": false, "minWords": 700, "startHour": 7, "intervalHours": 4 }
+}

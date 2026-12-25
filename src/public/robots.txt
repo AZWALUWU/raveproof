@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raveproof.app-test2.workers.dev/sitemap.xml

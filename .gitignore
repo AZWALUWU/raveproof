@@ -7,4 +7,9 @@ dist
 !.env.example
 *.tsbuildinfo
 *.mp4
-!videos/*.mp4
+videos/studio/state/
+videos/studio/output/
+videos/studio/work/
+videos/studio/logs/
+videos/studio/blog/
+videos/studio/research/

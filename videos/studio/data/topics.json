@@ -1,0 +1,781 @@
+{
+  "hookVariants": {
+    "raveproof": [
+      {
+        "word": "One link.",
+        "text": "Turn happy customers into your best sales page."
+      },
+      {
+        "word": "Stop guessing.",
+        "text": "Here is the simplest way to collect real testimonials."
+      },
+      {
+        "word": "Your proof gap.",
+        "text": "One small change makes your site easier to trust."
+      },
+      {
+        "word": "Founders, listen.",
+        "text": "You already have the proof. You just need a place to put it."
+      }
+    ],
+    "proof-lab": [
+      {
+        "word": "Social proof, simply.",
+        "text": "One practical tip for turning happy customers into stories."
+      },
+      {
+        "word": "Trust gap?",
+        "text": "Small businesses lose sales to silence, not competitors."
+      },
+      {
+        "word": "Quick tip.",
+        "text": "Make asking for testimonials feel natural, not awkward."
+      },
+      {
+        "word": "Proof lab.",
+        "text": "A 20-second experiment for your next customer story."
+      }
+    ]
+  },
+  "ideas": {
+    "raveproof": [
+      {
+        "slug": "one-link",
+        "kicker": "PRODUCT TIP",
+        "body": [
+          {
+            "word": "Send one link.",
+            "text": "No account needed, no back-and-forth email threads."
+          },
+          {
+            "word": "They rate and write.",
+            "text": "Five stars, a short note, a name and a role."
+          },
+          {
+            "word": "You approve.",
+            "text": "Nothing goes public until you say yes."
+          }
+        ],
+        "proof": {
+          "word": "Curated, not automatic.",
+          "text": "Every submission waits in one calm inbox."
+        },
+        "cta": {
+          "word": "Start free.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "Collect real testimonials with one link: customers rate, write, and submit. You approve every word before it goes live.",
+        "tags": [
+          "testimonials",
+          "socialproof",
+          "smallbusiness",
+          "saas",
+          "raveproof"
+        ]
+      },
+      {
+        "slug": "better-questions",
+        "kicker": "QUICK TIP",
+        "body": [
+          {
+            "word": "Ask what changed.",
+            "text": "Before and after beats 'great service' every time."
+          },
+          {
+            "word": "Ask who it is for.",
+            "text": "Specific people make specific quotes."
+          },
+          {
+            "word": "Ask what nearly stopped them.",
+            "text": "Objections answered in the customer's own words."
+          }
+        ],
+        "proof": {
+          "word": "Better prompts, better quotes.",
+          "text": "Specific questions give you usable proof."
+        },
+        "cta": {
+          "word": "Free question generator.",
+          "text": "raveproof.app-test2.workers.dev/tools/testimonial-questions/"
+        },
+        "caption": "Vague asks get vague testimonials. Three specific questions that produce quotes you can actually publish.",
+        "tags": [
+          "testimonialquestions",
+          "copywriting",
+          "marketingtips",
+          "smallbusiness",
+          "raveproof"
+        ]
+      },
+      {
+        "slug": "one-line-embed",
+        "kicker": "FEATURE",
+        "body": [
+          {
+            "word": "Copy one snippet.",
+            "text": "A div and a script tag, nothing else to maintain."
+          },
+          {
+            "word": "Paste it anywhere.",
+            "text": "Landing page, pricing page, checkout, docs."
+          },
+          {
+            "word": "Shadow DOM keeps it clean.",
+            "text": "Your styles stay yours and the wall stays beautiful."
+          }
+        ],
+        "proof": {
+          "word": "No cookie banner.",
+          "text": "Public walls and embeds use cookieless aggregate counts."
+        },
+        "cta": {
+          "word": "Try the embed demo.",
+          "text": "raveproof.app-test2.workers.dev/embed-demo"
+        },
+        "caption": "Embed your wall of love with one line. Shadow DOM means host-page CSS never breaks the widget.",
+        "tags": [
+          "webdev",
+          "embed",
+          "testimonialwall",
+          "socialproof",
+          "raveproof"
+        ]
+      },
+      {
+        "slug": "themes-that-fit",
+        "kicker": "FEATURE",
+        "body": [
+          {
+            "word": "Pick Daylight or Midnight.",
+            "text": "Bright and calm, or dark and focused."
+          },
+          {
+            "word": "Try Editorial.",
+            "text": "Story-first layout for longer testimonials."
+          },
+          {
+            "word": "Set your accent.",
+            "text": "One colour makes the wall feel like your brand."
+          }
+        ],
+        "proof": {
+          "word": "Four hand-tuned themes.",
+          "text": "No page builder required."
+        },
+        "cta": {
+          "word": "Design your wall free.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "Four hand-tuned wall themes and your own accent colour. Publish a wall that looks like your brand in minutes.",
+        "tags": [
+          "design",
+          "testimonialwall",
+          "landingpage",
+          "nocode",
+          "raveproof"
+        ]
+      },
+      {
+        "slug": "proof-without-fake-reviews",
+        "kicker": "PRINCIPLE",
+        "body": [
+          {
+            "word": "Collect real words.",
+            "text": "No imported reviews, no invented ratings."
+          },
+          {
+            "word": "Moderate every submission.",
+            "text": "Approve, hide, or edit typos before publishing."
+          },
+          {
+            "word": "Feature only what is true.",
+            "text": "Pin the strongest, most specific stories."
+          }
+        ],
+        "proof": {
+          "word": "Genuine feedback only.",
+          "text": "A wall you can defend to any customer."
+        },
+        "cta": {
+          "word": "Build a wall of love.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "Fake reviews kill trust. Raveproof is built for genuine feedback: moderated, edited for typos, and published only by you.",
+        "tags": [
+          "trust",
+          "reviews",
+          "ethics",
+          "socialproof",
+          "raveproof"
+        ]
+      },
+      {
+        "slug": "measure-what-matters",
+        "kicker": "ANALYTICS",
+        "body": [
+          {
+            "word": "See wall views.",
+            "text": "Know how many people open your hosted wall."
+          },
+          {
+            "word": "Track widget loads.",
+            "text": "See where the embedded wall actually runs."
+          },
+          {
+            "word": "Watch form conversion.",
+            "text": "Views to submits, without a cookie banner."
+          }
+        ],
+        "proof": {
+          "word": "Cookieless aggregate counts.",
+          "text": "No per-visitor identifiers, no third-party trackers."
+        },
+        "cta": {
+          "word": "Open the live demo.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "Measure wall views, widget loads, CTA clicks, and form conversion with cookieless aggregate counters.",
+        "tags": [
+          "analytics",
+          "privacy",
+          "socialproof",
+          "marketing",
+          "raveproof"
+        ]
+      }
+    ],
+    "proof-lab": [
+      {
+        "slug": "deadline-beats-someday",
+        "kicker": "ASK BETTER",
+        "body": [
+          {
+            "word": "Ask right after the win.",
+            "text": "The moment they say 'that worked' is the moment to ask."
+          },
+          {
+            "word": "Give a small deadline.",
+            "text": "'Could you send it by Friday?' beats 'whenever'."
+          },
+          {
+            "word": "Make the ask one link.",
+            "text": "One tap, one short form, done in two minutes."
+          }
+        ],
+        "proof": {
+          "word": "Timing beats chasing.",
+          "text": "A well-timed ask turns silence into stories."
+        },
+        "cta": {
+          "word": "Steal the ask script.",
+          "text": "raveproof.app-test2.workers.dev/tools/testimonial-questions/"
+        },
+        "caption": "Happy customers forget to leave reviews. Ask right after the win, give a tiny deadline, and send one link.",
+        "tags": [
+          "testimonials",
+          "smallbusiness",
+          "customerstories",
+          "marketingtips",
+          "prooflab"
+        ]
+      },
+      {
+        "slug": "feature-the-outcome",
+        "kicker": "STORY TIP",
+        "body": [
+          {
+            "word": "Lead with the result.",
+            "text": "'We booked three new clients' beats 'great tool'."
+          },
+          {
+            "word": "Use their exact words.",
+            "text": "Light editing only: typos and private details."
+          },
+          {
+            "word": "Show the before and after.",
+            "text": "Where they started and where they landed."
+          }
+        ],
+        "proof": {
+          "word": "Outcome quotes beat adjectives.",
+          "text": "One concrete result is worth ten superlatives."
+        },
+        "cta": {
+          "word": "Turn reviews into a wall.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "Feature the outcome, not the adjective. Ask customers what actually changed and publish the specific result.",
+        "tags": [
+          "testimonialtips",
+          "socialproof",
+          "casestudy",
+          "founders",
+          "prooflab"
+        ]
+      },
+      {
+        "slug": "three-question-testimonial",
+        "kicker": "FORM TIP",
+        "body": [
+          {
+            "word": "Start with one question.",
+            "text": "'What did you love about the class?' is enough."
+          },
+          {
+            "word": "Add one detail prompt.",
+            "text": "A role or company makes the quote credible."
+          },
+          {
+            "word": "End with a soft CTA.",
+            "text": "No upsell on the thank-you screen."
+          }
+        ],
+        "proof": {
+          "word": "Short prompts get finished.",
+          "text": "Long forms lose replies before they are sent."
+        },
+        "cta": {
+          "word": "Generate your questions free.",
+          "text": "raveproof.app-test2.workers.dev/tools/testimonial-questions/"
+        },
+        "caption": "Long testimonial forms lose replies. A short prompt plus one detail field gets finished submissions.",
+        "tags": [
+          "testimonialform",
+          "smallbusiness",
+          "customerfeedback",
+          "marketingtips",
+          "prooflab"
+        ]
+      },
+      {
+        "slug": "proof-where-doubt-lives",
+        "kicker": "PLACEMENT TIP",
+        "body": [
+          {
+            "word": "Put it beside the price.",
+            "text": "That is where hesitation gets loudest."
+          },
+          {
+            "word": "Add it near the signup.",
+            "text": "One real quote next to the button."
+          },
+          {
+            "word": "Embed it at checkout.",
+            "text": "Reassure people right before they pay."
+          }
+        ],
+        "proof": {
+          "word": "Proof works at the doubt point.",
+          "text": "A footer badge is easy to miss."
+        },
+        "cta": {
+          "word": "Embed a wall in one line.",
+          "text": "raveproof.app-test2.workers.dev/embed-demo"
+        },
+        "caption": "Do not hide proof in the footer. Place testimonials where hesitation happens: pricing, signup, checkout.",
+        "tags": [
+          "cro",
+          "landingpage",
+          "socialproof",
+          "conversion",
+          "prooflab"
+        ]
+      },
+      {
+        "slug": "silence-is-not-a-no",
+        "kicker": "FOLLOW-UP",
+        "body": [
+          {
+            "word": "They are busy, not refusing.",
+            "text": "One quiet customer is not a rejection."
+          },
+          {
+            "word": "Send one gentle nudge.",
+            "text": "Reply in the same thread, two days later."
+          },
+          {
+            "word": "Lower the effort.",
+            "text": "Two lines or a voice note is plenty."
+          }
+        ],
+        "proof": {
+          "word": "One nudge recovers asks.",
+          "text": "Politeness plus ease beats pressure."
+        },
+        "cta": {
+          "word": "Send your next ask.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "A quiet customer is not a no. One gentle follow-up with a lower-effort option recovers testimonial requests.",
+        "tags": [
+          "followup",
+          "testimonials",
+          "smallbusiness",
+          "communication",
+          "prooflab"
+        ]
+      },
+      {
+        "slug": "video-proof-in-30-seconds",
+        "kicker": "VIDEO PROOF",
+        "body": [
+          {
+            "word": "Ask one specific question.",
+            "text": "One question, one take, no script needed."
+          },
+          {
+            "word": "Let them film on a phone.",
+            "text": "Vertical video works everywhere."
+          },
+          {
+            "word": "Paste a link.",
+            "text": "YouTube or Vimeo links are built into the form."
+          }
+        ],
+        "proof": {
+          "word": "A short clip beats a paragraph.",
+          "text": "30 seconds of a real face builds trust fast."
+        },
+        "cta": {
+          "word": "Collect video testimonials.",
+          "text": "raveproof.app-test2.workers.dev"
+        },
+        "caption": "A 30-second phone video beats a paragraph. Ask one specific question, then let customers paste a YouTube or Vimeo link.",
+        "tags": [
+          "videotestimonials",
+          "ugc",
+          "socialproof",
+          "smallbusiness",
+          "prooflab"
+        ]
+      }
+    ]
+  },
+  "blog": [
+    {
+      "keyword": "how to ask for testimonials",
+      "title": "How to Ask for Testimonials (Without Sounding Awkward)",
+      "meta": "How to ask for testimonials without sounding awkward: exact timing, wording, and a one-link flow that gets polite replies from busy customers.",
+      "angle": "Copy-paste ask scripts and timing rules for busy small teams.",
+      "steps": [
+        "Pick the exact moment after a customer gets a visible win, not weeks later during a quiet month.",
+        "Lead with the customer's outcome: say what they achieved and ask if they would be open to sharing the story.",
+        "Give one specific prompt instead of an open request, such as what changed or who they would recommend it to.",
+        "Make sending the testimonial a one-link, two-minute task with no account and no app to install.",
+        "Thank them, confirm how the quote will be edited and shown, and ask permission before publishing their name.",
+        "If there is no reply after two or three busy days, send one gentle follow-up with an even easier option."
+      ],
+      "mistakes": [
+        "Asking every customer at once with a copy-pasted blast.",
+        "Sending a long questionnaire when one good sentence would do.",
+        "Publishing a testimonial without checking names, roles, or private details."
+      ]
+    },
+    {
+      "keyword": "testimonial questions",
+      "title": "Testimonial Questions That Get Specific, Usable Answers",
+      "meta": "The best testimonial questions move beyond 'great service' to real outcomes. Use these prompts to collect quotes you can publish.",
+      "angle": "A bank of prompts grouped by what you want to prove.",
+      "steps": [
+        "Start with a before-and-after prompt so the answer describes a concrete change instead of a feeling.",
+        "Ask what almost stopped them from buying, and turn their answer into an objection-handling quote.",
+        "Ask who the work is for, which makes the testimonial more credible for the reader who shares that role.",
+        "Ask for one number or result the customer already knows, without pressuring them for private metrics.",
+        "Keep it to three questions in the form and put the rest in a short follow-up conversation."
+      ],
+      "mistakes": [
+        "Using vague prompts like 'tell us about your experience'.",
+        "Leading questions that put words in the customer's mouth.",
+        "Asking for a rating without asking for a reason."
+      ]
+    },
+    {
+      "keyword": "testimonial page examples",
+      "title": "Testimonial Page Examples That Build Trust",
+      "meta": "High-trust testimonial page examples: specific quotes, real context, video proof, and clear placement near the moment of doubt.",
+      "angle": "A practical checklist readers can apply to their own page today.",
+      "steps": [
+        "Lead with one strong testimonial that names a concrete outcome, then group shorter quotes around the problem they address.",
+        "Show context next to each quote: full name, role, company, and a real photo or initial avatar when allowed.",
+        "Mix formats by placing a short video link beside written stories so skimmers and readers both find proof.",
+        "Make the page fast and readable on mobile, with generous spacing and one clear next step.",
+        "Link the wall from pricing and signup pages so proof appears where hesitation happens."
+      ],
+      "mistakes": [
+        "A wall of identical five-star cards with no names or details.",
+        "Unedited typos that make quotes look fabricated.",
+        "Burying proof in a footer with a tiny link."
+      ]
+    },
+    {
+      "keyword": "testimonial request email",
+      "title": "How to Write a Testimonial Request Email That Gets Replies",
+      "meta": "A short testimonial request email template that respects the customer's time and makes replying feel easy, plus a follow-up rule.",
+      "angle": "Email structure, subject lines and one-link flow.",
+      "steps": [
+        "Write a subject line about the customer's result, not about your marketing needs.",
+        "Open with one specific thing they achieved so the email does not read as a mass request.",
+        "Ask for a short testimonial and provide a single link where they can submit it in two minutes.",
+        "Say how the quote will be used and offer to link to their business or profile in return.",
+        "Follow up once in the same thread after a few days, then leave the door open without pressure."
+      ],
+      "mistakes": [
+        "Attaching a document or asking them to reply with a long essay.",
+        "Hiding the ask in the fifth paragraph.",
+        "Sending the same email to everyone with personalisation missing."
+      ]
+    },
+    {
+      "keyword": "video testimonials",
+      "title": "Video Testimonials: How to Collect Them Without a Studio",
+      "meta": "Collect authentic video testimonials with a phone, one specific question, and a simple link field. No crew, script, or editing suite required.",
+      "angle": "A lightweight process for real customers recording honest clips.",
+      "steps": [
+        "Ask one concrete question so the customer does not freeze staring at a blank camera.",
+        "Invite a vertical phone recording under one minute, filmed wherever they already are.",
+        "Give simple framing advice: eye level, window light, and noise-free room.",
+        "Use a form that accepts a YouTube or Vimeo link instead of asking for raw video files.",
+        "Review every clip before publishing and get written permission for the final cut."
+      ],
+      "mistakes": [
+        "Sending a corporate script that makes customers sound robotic.",
+        "Demanding raw 4K files over email.",
+        "Publishing a clip without checking private information in the background."
+      ]
+    },
+    {
+      "keyword": "testimonial form",
+      "title": "What a Good Testimonial Form Should Ask",
+      "meta": "Design a testimonial form that gets finished: short fields, star rating, role, optional video link, and clear publication consent.",
+      "angle": "Field-by-field guidance for a form customers finish.",
+      "steps": [
+        "Keep the required fields small: rating, testimonial text, name, and role or company.",
+        "Use the first question to prompt a specific story instead of a generic comment box.",
+        "Add an optional video link field that accepts YouTube or Vimeo and validates the URL.",
+        "Show a simple thank-you message that confirms when the testimonial will be reviewed.",
+        "Protect the form with a honeypot and rate limiting so spam never reaches your inbox."
+      ],
+      "mistakes": [
+        "Asking for a password, account, or app download.",
+        "Ten required fields before the submit button.",
+        "Publishing submissions automatically without moderation."
+      ]
+    },
+    {
+      "keyword": "social proof for small business",
+      "title": "Social Proof for Small Businesses: A Practical Starter Guide",
+      "meta": "A no-budget social proof for small business plan: collect honest testimonials, place them at decision points, and measure what gets used.",
+      "angle": "A simple weekly loop for local businesses and solo founders.",
+      "steps": [
+        "List the moments customers say thank you and turn each one into a natural ask.",
+        "Collect ten genuine testimonials before designing a big page; consistency matters more than volume.",
+        "Group quotes by the doubt they answer, such as price, trust, speed, or fit.",
+        "Publish a hosted wall and embed the best three quotes on your most visited pages.",
+        "Review wall views and form conversion every month and replace the weakest quotes."
+      ],
+      "mistakes": [
+        "Buying fake reviews or importing unverified ratings.",
+        "Copying testimonials without written permission.",
+        "Using a single generic quote everywhere."
+      ]
+    },
+    {
+      "keyword": "customer reviews vs testimonials",
+      "title": "Customer Reviews vs Testimonials: What's the Difference?",
+      "meta": "Customer reviews vs testimonials: what is the difference, how each is collected, and which type of social proof your small business needs first.",
+      "angle": "Definitions, examples, and which one a small business needs first.",
+      "steps": [
+        "Define reviews as rating-based feedback left on a public platform such as a marketplace or search listing.",
+        "Define testimonials as curated stories customers give directly to you for your own site or wall.",
+        "Use reviews for discovery and trust on third-party platforms customers already check.",
+        "Use testimonials on landing pages, pricing pages, and checkout where a specific story answers doubt.",
+        "Keep both honest and independent: never edit a review's meaning or invent a testimonial."
+      ],
+      "mistakes": [
+        "Presenting a curated testimonial as an independent review.",
+        "Ignoring negative reviews instead of responding honestly.",
+        "Publishing customer names without consent."
+      ]
+    },
+    {
+      "keyword": "embed testimonials on a website",
+      "title": "How to Embed Testimonials on a Website in One Line",
+      "meta": "How to embed testimonials on a website with one script tag. Shadow DOM, moderation, and cookieless counts make embedded walls simple and safe.",
+      "angle": "The technical and editorial checklist for embedding a wall.",
+      "steps": [
+        "Choose which approved testimonials belong on the page you are embedding, such as pricing or homepage.",
+        "Copy the embed snippet from your wall editor and paste it where the proof should appear.",
+        "Keep the widget isolated with Shadow DOM so your site's CSS cannot break the testimonial styles.",
+        "Confirm the embed works on mobile and check that it does not create a cookie banner requirement.",
+        "Measure widget loads and CTA clicks so you can move the wall to where it performs best."
+      ],
+      "mistakes": [
+        "Embedding unmoderated submissions directly onto a sales page.",
+        "Loading a heavy review widget that slows down the whole page.",
+        "Forgetting to test the embed after a site redesign."
+      ]
+    },
+    {
+      "keyword": "wall of love",
+      "title": "What Is a Wall of Love? (And Why It Works)",
+      "meta": "A wall of love turns customer testimonials into a shareable proof page. Learn what to include, how to keep it trustworthy, and how to embed it.",
+      "angle": "Explainer plus launch checklist for a first wall of love.",
+      "steps": [
+        "Collect testimonials first, then choose a theme that matches your brand and audience.",
+        "Write a short headline and subheadline that frame the proof instead of leaving the page generic.",
+        "Feature the strongest quotes at the top and group others by the objection they answer.",
+        "Host the wall on its own link and embed it on your site with one script tag.",
+        "Update the wall every month and remove quotes that no longer reflect your offer."
+      ],
+      "mistakes": [
+        "Waiting for perfect branding before collecting any quotes.",
+        "Auto-publishing every submission to the wall.",
+        "Treating the wall as a one-time launch instead of a living page."
+      ]
+    },
+    {
+      "keyword": "when to ask for a testimonial",
+      "title": "When to Ask for a Testimonial: 7 Moments That Convert",
+      "meta": "When to ask for a testimonial: the seven customer moments that convert best, from first result and support wins to renewal and referrals.",
+      "angle": "A timeline of seven ask moments for service and product businesses.",
+      "steps": [
+        "Ask right after the first result or milestone, when the change is still fresh in the customer's mind.",
+        "Ask after a support conversation ends with relief, when effort has clearly been worth it.",
+        "Ask at renewal or repeat purchase, when trust is already proven.",
+        "Ask after an upgrade or new feature they have used for a week.",
+        "Ask when a customer refers someone new, because advocacy is already happening."
+      ],
+      "mistakes": [
+        "Asking before the customer has received any value.",
+        "Waiting six months until the details are forgotten.",
+        "Asking only once and never following up."
+      ]
+    },
+    {
+      "keyword": "testimonial request follow up",
+      "title": "Testimonial Request Follow Up: The Gentle Nudge That Works",
+      "meta": "A testimonial request follow up that stays polite and low-pressure: the timing, exact wording, and when to stop chasing the customer.",
+      "angle": "A follow-up script and cadence that respects the relationship.",
+      "steps": [
+        "Wait two or three working days after the first request before following up.",
+        "Reply in the same thread so the customer does not need to remember the context.",
+        "Offer a smaller option, such as two sentences or a voice note, to lower the effort.",
+        "Make the link visible again so sending takes one tap.",
+        "Stop after one follow-up unless the customer says they will send it later."
+      ],
+      "mistakes": [
+        "Sending repeated reminders on a schedule.",
+        "Guilt-tripping the customer in the follow-up.",
+        "Asking for a testimonial in the same message as a sales pitch."
+      ]
+    },
+    {
+      "keyword": "testimonial wall for client sites",
+      "title": "Testimonial Wall for Client Sites: An Agency Playbook",
+      "meta": "How agencies build a testimonial wall for client sites: collect, approve, style, embed with one line and hand off cleanly.",
+      "angle": "Agency workflow from client reviews to an embeddable, billable deliverable.",
+      "steps": [
+        "Create one collection form per client and send it to the people who already gave positive feedback in chats or emails.",
+        "Route every reply into a single approval inbox, then edit typos and confirm permission before anything goes live.",
+        "Pick the theme, accent colour and logo that match the client site, and feature the strongest two or three quotes at the top.",
+        "Embed the wall with one script tag on the pages where visitors decide, then test the page on mobile.",
+        "Hand off the workspace or wall link with a short note on how to approve new quotes and export them as CSV or JSON."
+      ],
+      "mistakes": [
+        "Screenshotting reviews and pasting them into a static carousel that no one maintains.",
+        "Publishing a client quote without checking names, roles or private details.",
+        "Treating the wall as a one-off instead of a repeatable service with a clear handoff."
+      ]
+    },
+    {
+      "keyword": "what makes a good testimonial",
+      "title": "What Makes a Good Testimonial? A 5-Part Anatomy",
+      "meta": "What makes a good testimonial convincing? A five-part anatomy, weak-vs-strong examples, and a simple formula for a wall of love that sells.",
+      "angle": "A five-part anatomy of believable testimonials with weak-vs-strong examples.",
+      "steps": [
+        "Capture the before state so the reader understands what life looked like before the customer found you.",
+        "Ask for the specific change or result rather than general praise, and keep any numbers the customer already knows.",
+        "Include the hesitation or alternative they considered, because honest friction makes the story believable.",
+        "Name the person, their role or business, and who the outcome is best suited for.",
+        "Close with the customer recommendation in their own words instead of polishing it into a slogan."
+      ],
+      "mistakes": [
+        "Settling for \"great service, highly recommend\" with no scene or outcome.",
+        "Rewriting the quote until it sounds like your marketing copy.",
+        "Using a five-star wall with identical cards and no context."
+      ]
+    },
+    {
+      "keyword": "cookieless analytics",
+      "title": "Cookieless Analytics: What You Can Measure Without Tracking",
+      "meta": "Cookieless analytics for testimonial walls: the aggregate counts Raveproof records, what they mean, what they cannot tell you, and how to read them honestly.",
+      "angle": "Explain aggregate counters, their meaning and limits, without compliance overclaims.",
+      "steps": [
+        "Track only aggregate daily events: wall views, widget loads, CTA clicks, form views, form submits and conversion.",
+        "Read conversion as submits divided by form views for the same workspace and compare it week over week.",
+        "Use wall views and widget loads to see which surfaces get attention, then move the embed closer to decision points.",
+        "Set one question before looking at the numbers, such as whether pricing-page proof increases form starts.",
+        "Document what cookieless counters cannot tell you, including unique visitors, attribution paths and personal identity."
+      ],
+      "mistakes": [
+        "Calling aggregate counters a compliance guarantee instead of describing exactly what is collected.",
+        "Counting a CTA click as a sale or assuming every view is a unique person.",
+        "Adding a third-party tracker to a wall that promises no cookies."
+      ]
+    },
+    {
+      "keyword": "embed a testimonial wall",
+      "title": "How to Embed a Testimonial Wall on Any Website",
+      "meta": "Embed a testimonial wall with one div and one script tag. Works anywhere you can paste HTML, with Shadow DOM keeping your styles intact.",
+      "angle": "Step-by-step embed guide focused on Shadow DOM isolation and page fit.",
+      "steps": [
+        "Approve the testimonials you want on the wall and choose a layout that reads well on narrow screens.",
+        "Copy the embed snippet from your wall editor and paste it where the proof should appear on the page.",
+        "Keep the script tag async and let the widget render inside its Shadow DOM so site styles stay separate.",
+        "Test spacing, font size and CTA clicks on mobile before publishing the page.",
+        "Check widget loads and CTA clicks after a week and move the wall if visitors never reach it."
+      ],
+      "mistakes": [
+        "Pasting raw testimonials from a chat screenshot instead of a maintained wall.",
+        "Loading a heavy review script before the page content.",
+        "Embedding unapproved submissions that have not been checked for private details."
+      ]
+    },
+    {
+      "keyword": "how to ask for a testimonial",
+      "title": "How to Ask for a Testimonial: Scripts That Get Replies",
+      "meta": "How to ask for a testimonial without sounding awkward: when to ask, what to say, and copy-paste scripts for email, DM, SMS and follow-ups.",
+      "angle": "Copy-paste ask scripts for email, DM, SMS, in-person and one gentle follow-up.",
+      "steps": [
+        "Ask right after a customer gets a win, while the change is still specific and easy to describe.",
+        "Open with the outcome they just shared, then make one small request with a two-minute effort.",
+        "Offer a short prompt instead of a blank page, such as what changed or who the work is best for.",
+        "Make sending easy with one link that works without an account, and mention how the quote will be used.",
+        "Send one polite follow-up in the same thread after a few days, then leave the door open without pressure."
+      ],
+      "mistakes": [
+        "Sending a long questionnaire through email attachments.",
+        "Waiting months until the customer has forgotten the details.",
+        "Asking in a sales pitch followed by a discount offer."
+      ]
+    },
+    {
+      "keyword": "local business testimonials",
+      "title": "Local Business Testimonials: From WhatsApp Praise to a Page",
+      "meta": "Local business testimonials, minus the tech headache: turn WhatsApp praise into approved, embeddable proof on a clean page your customers trust.",
+      "angle": "Simple workflow for local businesses with word-of-mouth stuck in chats.",
+      "steps": [
+        "Save the kind messages customers already send you and ask permission to turn each one into a testimonial.",
+        "Send a simple collection link so the customer adds their name, service and a short note in their own words.",
+        "Approve and lightly edit each reply for typos without changing its meaning.",
+        "Publish the best quotes on a clean hosted wall and embed a few on your homepage and booking page.",
+        "Add the link to your Google Business profile, receipts and follow-up messages so customers can see proof before they call."
+      ],
+      "mistakes": [
+        "Copying WhatsApp messages into a public page without consent.",
+        "Hiding proof only on social media where it disappears after a day.",
+        "Leaving old offers or prices inside quotes that are no longer accurate."
+      ]
+    }
+  ]
+}

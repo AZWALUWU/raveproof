@@ -1,0 +1,46 @@
+{
+  "source": "Snapshot of the product fact sheet (synced 2026-12-25; update this file when product facts change)",
+  "product": "Raveproof",
+  "tagline": "Testimonials that sell, minus the bloat.",
+  "siteUrl": "https://raveproof.app-test2.workers.dev",
+  "oneLiner": "Raveproof gives you one link to collect testimonials, one calm inbox to curate them, and a wall of love you can host or embed anywhere with one line of code.",
+  "verifiedFacts": [
+    "Shareable public collection form at /c/<slug>; customers do not need an account.",
+    "Form fields: 1-5 star rating, written note, name, role, company, optional YouTube or Vimeo video link (Pro; unlocked during beta).",
+    "Honeypot spam trap and per-connection submit rate limit on public forms.",
+    "Every customer submission arrives as pending; nothing goes public until the owner approves it.",
+    "Owner actions: approve, hide, feature (pins to the top), edit, delete; add testimonials manually.",
+    "Tags: up to 6 per testimonial, each up to 24 characters, lowercased and deduplicated.",
+    "Hosted public wall at /w/<slug> with brand name, logo, accent colour, headline, subheadline and optional CTA button.",
+    "Four themes: Daylight (light), Midnight, Editorial, Sunset.",
+    "Embed with one container div plus one script tag; the widget renders inside a Shadow DOM.",
+    "Cookieless, per-workspace, per-UTC-day aggregate counters: wall views, widget loads, CTA clicks, form views, form submits, conversion.",
+    "No third-party ad trackers or cookies on public walls or embeds.",
+    "Email + password accounts with PBKDF2-SHA256 (100,000 iterations, per-user salt), HttpOnly SameSite=Lax session cookies.",
+    "CSV + JSON export of workspace testimonials (Pro; unlocked for non-Agency workspaces during beta).",
+    "Password change and full workspace deletion remove workspace, walls, forms, testimonials and analytics.",
+    "One-click temporary demo workspace Halcyon Studio (Demo) expires after 48 hours.",
+    "Demo brands Fern & Field and Halcyon Studio are fictional sample content and must always be labelled as demo.",
+    "Free plan: 1 wall, 1 form, 25 testimonials, Daylight theme; Pro listed at $19/month: 5 walls/forms, 250 testimonials, Midnight + Editorial, video links, hide branding, exports; Agency listed at $49/month: 25 walls/forms, 2,000 testimonials, all four themes, waitlist only.",
+    "Public beta: every new workspace gets Pro-level limits and features unlocked free while billing is not wired; no card collected and no billing date promised.",
+    "Payment processing is not wired; no charge can be made."
+  ],
+  "betaStatement": "Public beta: Pro features are unlocked free while billing is not yet live. No card required, no billing date promised. Agency is waitlist only.",
+  "redClaims": [
+    "Fake customers, logos, quotes, ratings, trusted-by counts, revenue, growth charts or awards.",
+    "Presenting Fern & Field, Halcyon Studio or demo testimonials as real customers.",
+    "Anything suggesting reviews/testimonials can be manufactured or AI-generated for customers.",
+    "Free forever, price locked for life, billing launches on a date, or fake urgency.",
+    "Unlimited walls, forms or testimonials (limits are finite and published).",
+    "GDPR/CCPA/HIPAA/WCAG compliant, military-grade security, unhackable, 100% secure.",
+    "Guaranteed outcomes, double/triple/10x sales or conversions.",
+    "Native video upload/recording inside Raveproof (video is YouTube/Vimeo links only).",
+    "Trustpilot/Google Reviews integration or any non-existent integration.",
+    "Any claim that another company uses or endorses Raveproof without written permission."
+  ],
+  "disclaimers": {
+    "demo": "Demo workspace with fictional sample content.",
+    "beta": "Public beta: Pro features are unlocked free while billing is not yet live.",
+    "thirdPartyStat": "Only use third-party statistics with source name, year, exact figure and link."
+  }
+}
